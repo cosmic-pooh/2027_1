@@ -1,0 +1,36 @@
+【head領域の中に入れるコード】
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap" rel="stylesheet">
+
+
+
+
+
+【htmlのコード】
+<h1 class="top-midashi dela-gothic-one-regular">コース紹介</h1>
+
+
+
+
+
+【cssのコード】
+.top-midashi {
+    text-align: center;
+    font-size: 100px;
+    padding-top: 170px;
+    color: #535F91;
+}
+
+.dela-gothic-one-regular {
+  font-family: "Dela Gothic One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+@media screen and (max-width: 767px) {
+    .top-midashi {
+        font-size: 60px;
+        padding-top: 50px;
+    }
+}

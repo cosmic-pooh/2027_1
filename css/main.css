@@ -1,0 +1,302 @@
+.box {
+    text-align: center;
+    border: 10px solid;
+    border-image: linear-gradient(to right, #19a5fb, #faf31c, #e927dc) 1;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    height: 400px;
+    margin-inline: auto;
+    max-width: 700px;
+    width: auto;
+    background-color: #FFF;
+}
+
+.day {
+    font-size: 100px;
+    color: #ffffff;
+    text-align: center;
+    margin: 30px 0 20px;
+    text-shadow: #939393 2px 2px 1px;
+}
+
+.time {
+    font-size: 50px;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 80px;
+    text-shadow: #939393 2px 2px 1px;
+}
+
+.week {
+    font-size: 50px;
+    letter-spacing: 4px;
+    margin: 0 5px;
+}
+
+.lasttime {
+    font-size: 35px;
+}
+
+/* スマホの時の日付 */
+@media screen and (max-width: 767px) {
+    .day {
+        font-size: 35px;
+        color: #ffffff;
+        text-align: center;
+        margin: 20px 0 10px;
+        text-shadow: #939393 2px 2px 1px;
+    }
+
+    .time {
+        font-size: 25px;
+        color: #ffffff;
+        text-align: center;
+        margin-bottom: 50px;
+        text-shadow: #939393 2px 2px 1px;
+    }
+
+    .week {
+        font-size: 25px;
+        letter-spacing: 1px;
+        margin: 0 5px;
+    }
+
+    .lasttime {
+        font-size: 15px;
+    }
+}
+
+
+h1.about,
+h5.about-t,
+h6.about-p {
+    color: #535F91;
+}
+
+h1.about {
+    margin-bottom: 0;
+}
+
+h5.about-t {
+    margin-top: 0;
+}
+
+h6.about-p {
+    font-size: 20px;
+    padding: 2vw 5vw;
+    line-height: 1.7;
+    padding-top: 0;
+    margin-top: 2vh;
+    font-weight: 400;
+}
+
+/* ====================================
+   モバイルメニュー
+==================================== */
+
+@media screen and (max-width: 767px) {
+    .box {
+        text-align: center;
+        border: 10px solid;
+        border-image: linear-gradient(to right, #19a5fb, #faf31c, #e927dc) 1;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        height: 300px;
+        margin-inline: auto;
+        max-width: 600px;
+        width: auto;
+        background-color: #FFF;
+    }
+
+    h6.about-p {
+        font-size: 15px;
+        padding: 2vw 5vw;
+        line-height: 1.7;
+        padding-top: 0;
+        margin-top: 2vh;
+        font-weight: 400;
+    }
+}
+
+
+.live-img {
+    display: block;
+    text-align: center;
+    height: 400px;
+    margin-inline: auto;
+    max-width: 700px;
+    width: auto;
+    margin-top: 8vh;
+
+}
+
+.live-link {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    position: relative;
+}
+
+.live-link li {
+    margin: 2vh 2vw;
+    padding: 2vh 2vw;
+}
+
+.live-link a {
+    text-decoration: none;
+    color: #FFF;
+    font-size: 25px;
+    text-align: center;
+}
+
+.live-link a:hover {
+    color: #FFF131;
+}
+
+.live-link img {
+    display: block;
+    height: 30vh;
+}
+
+.link-btn {
+    background-color: #535F91;
+    border: 6px solid #FFFFFF;
+    border-radius: 50px;
+    width: 20%;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px 0;
+    margin: 0 auto;
+    text-decoration: none;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.live-ill-1 {
+    position: absolute;
+    bottom: 3vh;
+    left: 25vw;
+}
+
+.live-ill-2 {
+    position: absolute;
+    bottom: 3vh;
+    left: 60vw;
+}
+
+/* スマホの時の学生ライブｃｓｓ */
+
+@media screen and (max-width: 767px) {
+    .live-link img {
+        display: block;
+        height: 15vh;
+    }
+
+    .live-ill-1 {
+        position: absolute;
+        bottom: 8vh;
+        left: -10vw;
+        width: 45%;
+    }
+
+    .live-ill-2 {
+        position: absolute;
+        bottom: 8vh;
+        left: 60vw;
+        width: 45%;
+    }
+
+    .link-btn {
+        background-color: #535F91;
+        border: 6px solid #FFFFFF;
+        border-radius: 50px;
+        width: 80%;
+        color: #FFFFFF;
+        text-align: center;
+        padding: 20px 0;
+        margin: 10px auto 0;
+        text-decoration: none;
+        font-size: 0.8em;
+        font-weight: bold;
+    }
+
+    .live-img {
+        display: block;
+        text-align: center;
+        height: 250px;
+        margin-inline: auto;
+        max-width: 500px;
+        width: auto;
+        margin-top: 8vh;
+
+    }
+}
+
+
+.main-menu {
+    display: flex;
+    flex-flow: row;
+    list-style-type: none;
+}
+
+.main-menu a {
+    text-decoration: none;
+    color: #fff;
+}
+
+figure {
+    font-size: 50px;
+    text-align: center;
+    margin: 10px 30px;
+}
+
+figcaption {
+    font-size: 20px;
+    text-align: center;
+}
+
+figure:hover {
+    color: #FFF131;
+}
+
+.main-menu {
+    margin: 30px;
+    background-color: #E4FBFBE5;
+    border: #535F91 5px solid;
+    height: 40vh;
+    /* width: 90vw; */
+}
+
+.main-menu li {
+    flex: 1 1 auto;
+    margin: 80px 100px;
+    background-color: #535F91;
+    border-radius: 7px;
+    padding: 40px;
+}
+
+/* ====================================
+   モバイルメニュー
+==================================== */
+
+@media screen and (max-width: 767px) {
+    .main-menu {
+        flex-flow: column;
+        flex: 1 1 400;
+        height: 100vh;
+    }
+    .main-menu li {
+    flex: 1 1 auto;
+    margin: 40px;
+    background-color: #535F91;
+    border-radius: 7px;
+    padding: 40px 40px 0;
+}
+figure {
+    font-size: 40px;
+    margin: 0;
+}
+}
+
+.map {
+    display: flex;
+    justify-content: center;
+}

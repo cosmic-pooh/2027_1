@@ -1,0 +1,331 @@
+/* ページ全体 */
+body {
+    background-image: linear-gradient(rgb(255, 255, 255), rgb(153, 226, 247) 61%, rgb(50, 197, 238));
+}
+
+.site-content {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* メインコンテンツ */
+main {
+    flex: 1;
+}
+
+/* フッター */
+.footer {
+    flex-shrink: 0;
+}
+
+/* 一番上の見出し */
+.top-midashi {
+    text-align: center;
+    font-size: 100px;
+    padding-top: 170px;
+    color: #535F91;
+}
+
+.dela-gothic-one-regular {
+    font-family: "Dela Gothic One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+@media screen and (max-width: 767px) {
+    .top-midashi {
+        font-size: 60px;
+        padding-top: 50px;
+    }
+
+    .about-br{
+        display: none;
+    }
+}
+
+
+/* about */
+.box {
+    text-align: center;
+    border: 10px solid;
+    border-image: linear-gradient(to right, #19a5fb, #faf31c, #e927dc) 1;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    height: 440px;
+    margin-inline: auto;
+    max-width: 700px;
+    width: auto;
+    background-color: #FFF;
+    margin-bottom: 50px;
+}
+
+h1.about,
+h5.about-t,
+h6.about-p {
+    color: #535F91;
+}
+
+h1.about {
+    margin-bottom: 0;
+}
+
+h5.about-t {
+    margin-top: 0;
+}
+
+h6.about-p {
+    font-size: 20px;
+    padding: 2vw 5vw;
+    line-height: 1.7;
+    padding-top: 0;
+    margin-top: 2vh;
+    font-weight: 400;
+}
+
+/* ４つのボタン共通設定 */
+.choice-btn,
+.gallery,
+.gallery ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* ボタンエリア（2列 × 2行） */
+.choice-btn {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* 均等な2列 */
+    gap: 15px;
+    /* ボタン同士の すきま */
+    width: 100%;
+    /* 画面幅に対する割合 */
+    max-width: 700px;
+    /* 全体の最大幅 */
+    margin: 0 auto 30px;
+    /* 中央寄せ＆下のボックスとの余白 */
+}
+
+.choice-btn li {
+    cursor: pointer;
+    opacity: 0.65;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+    /* 枠線の太さを幅の内側に含める */
+}
+
+.choice-btn li:hover {
+    opacity: 0.95;
+    transform: translateY(-4px);
+}
+
+.choice-btn li.is-active {
+    opacity: 1;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.choice-btn img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+@media screen and (max-width: 767px) {
+    .choice-btn {
+        gap: 5px;
+    }
+}
+
+
+/* コンテンツエリア（切り替え表示） */
+.gallery {
+    width: 90%;
+    max-width: 900px;
+    /* 上の .choice-btn と同じにする */
+    margin: 0 auto;
+}
+
+/* 最初はすべての項目を非表示 */
+.gallery>li {
+    display: none;
+}
+
+/* 表示対象の項目だけ表示＆ふわっと出すアニメーション */
+.gallery>li.is-show {
+    display: block;
+    animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* コース背景 */
+.all h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+}
+
+.computer-b {
+    background-image: url("../img/computer_b.png");
+    background-repeat: no-repeat;
+    background-size: 700px auto;
+    background-position: top;
+}
+
+.game-b {
+    background-image: url("../img/game_b.png");
+    background-repeat: no-repeat;
+    background-size: 700px auto;
+    background-position: top;
+}
+
+.design-b {
+    background-image: url("../img/design_b.png");
+    background-repeat: no-repeat;
+    background-size: 700px auto;
+    background-position: top;
+}
+
+.sound-b {
+    background-image: url("../img/sound_b.png");
+    background-repeat: no-repeat;
+    background-size: 700px auto;
+    background-position: top;
+}
+
+@media screen and (max-width: 767px) {
+    .computer-b {
+        background-size: 500px auto;
+    }
+    .game-b {
+        background-size: 500px auto;
+    }
+    .design-b {
+        background-size: 500px auto;
+    }
+    .sound-b {
+        background-size: 500px auto;
+    }
+}
+
+/* 4コース共通要素 */
+.kyoutu {
+    margin: 25px 0 100px;
+    place-items: center;
+}
+
+.kyoutu p,
+h3 {
+    font-size: 30px;
+    color: #535F91;
+    padding-top: 10px;
+}
+
+.kyoutu h3 {
+    margin: 100px 0 25px;
+}
+
+.kyoutu ul li {
+    list-style-type: disc;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.all {
+    top: 0%;
+    left: 0%;
+    width: 600px;
+    height: 800px;
+}
+
+@media screen and (max-width: 767px) {
+    .all {
+        width: 320px;
+        height: 470px;
+    }
+
+    .kyoutu p,
+    h3 {
+        font-size: 20px;
+    }
+
+    .kyoutu h3 {
+        margin: 10px 0 5px;
+    }
+}
+
+/* コンピュータ系要素 */
+.midashi-co {
+    font-size: 50px;
+    color: #14B3DA;
+    padding: 30px 0;
+    border-bottom: 2px solid #14B3DA;
+}
+
+.co-li {
+    color: #14B3DA;
+}
+
+/* ゲーム系要素 */
+.midashi-ga {
+    font-size: 50px;
+    color: #8DDB3F;
+    padding: 30px 0;
+    border-bottom: 2px solid #8DDB3F;
+}
+
+.ga-li {
+    color: #8DDB3F;
+}
+
+/* デザイン系要素 */
+.midashi-de {
+    font-size: 50px;
+    color: #F5CD3B;
+    padding: 30px 0;
+    border-bottom: 2px solid #F5CD3B;
+}
+
+.de-li {
+    color: #F5CD3B;
+}
+
+/* サウンド系要素 */
+.midashi-so {
+    font-size: 50px;
+    color: #F591A4;
+    padding: 30px 0;
+    border-bottom: 2px solid #F591A4;
+}
+
+.so-li {
+    color: #F591A4;
+}
+
+@media screen and (max-width: 767px) {
+    .midashi-co {
+        font-size: 30px;
+    }
+
+    .midashi-ga {
+        font-size: 30px;
+    }
+
+    .midashi-de {
+        font-size: 30px;
+    }
+
+    .midashi-so {
+        font-size: 30px;
+    }
+
+}

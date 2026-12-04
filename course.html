@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>学生作品展サイト2027</title>
+  <link rel="stylesheet" href="css/normalize.css">
+  <!-- reset.css ress -->
+  <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css" />
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/course.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap" rel="stylesheet">
+</head>
+</head>
+
+<body>
+  <!-- メインサイト始まり -->
+
+  <div class="site-content">
+
+    <header class="header">
+      <div class="nav">
+
+        <!-- PC用ナビゲーション -->
+        <nav class="pc-nav">
+          <a href="index.html" class="nav-link">
+            <span class="nav-en">Home</span>
+            <span class="nav-ja">ホーム</span>
+          </a>
+
+          <a href="course.html" class="nav-link">
+            <span class="nav-en">Course</span>
+            <span class="nav-ja">コース</span>
+          </a>
+
+          <a href="work.html"><button id="csrBtn" class="work-nav" type="button">
+              <span class="nav-top">
+                <span class="nav-en">Work</span>
+                <span class="pc-arrow"></span>
+              </span>
+              <span class="nav-ja">ワーク</span>
+            </button></a>
+
+
+          <a href="interview.html" class="nav-link" id="int">
+            <span class="nav-en">Interview</span>
+            <span class="nav-ja">インタビュー</span>
+          </a>
+        </nav>
+
+        <!-- スマホ用ボタン -->
+        <div class="mobile-buttons">
+          <button class="menu-toggle" id="menuToggle" type="button" aria-label="メニューを開く" aria-controls="mobileMenu"
+            aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- PC用メガメニュー -->
+      <div class="mega-menu" id="megaMenu">
+        <div class="menu-inner">
+
+          <div class="menu-feature">
+            <a href="#">
+              <img src="../img/ポスターイラスト.jpg" alt="作品展ポスター">
+              <h2>作品一覧</h2>
+            </a>
+          </div>
+
+          <div class="menu-column">
+            <h3>一年生</h3>
+            <div class="menu-links">
+              <a href="poster1.html">作品展ポスター1年</a>
+              <a href="stippling.html">点描</a>
+              <a href="car.html">車広告</a>
+              <a href="calendar.html">カレンダー</a>
+              <a href="3d.html">3Dモデリング1年</a>
+
+            </div>
+          </div>
+
+          <div class="menu-column">
+            <h3>二年生</h3>
+            <div class="menu-links">
+              <a href="poster2.html">作品展ポスター2年</a>
+              <a href="icon.html">50アイコン</a>
+              <a href="camp.html">キャンプカード</a>
+              <a href="newyear.html">年賀状</a>
+              <a href="3d2.html">3Dモデリング2年</a></li>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- 新しいスマホ用ナビゲーション -->
+      <nav class="mobile-menu" id="mobileMenu" aria-label="スマホ用メニュー" inert>
+        <div class="mobile-menu-inner">
+
+          <div class="mobile-menu-heading">
+            <span>MENU</span>
+            <small>学生作品展 2027</small>
+          </div>
+
+          <a href="index.html" class="mobile-nav-link">
+            <span>Home</span>
+            <small>ホーム</small>
+          </a>
+
+          <!-- Work アコーディオン -->
+          <div class="mobile-work" data-menu="work">
+            <button class="mobile-work-button" type="button" aria-expanded="false">
+              <span>Work</span>
+              <span class="mobile-work-right">
+                <small>作品</small>
+                <span class="mobile-arrow"></span>
+              </span>
+            </button>
+
+            <div class="mobile-work-content">
+              <a href="work.html">作品について<span>↗</span></a>
+
+              <div class="mobile-year">01 / 一年生</div>
+              <a href="poster1.html">作品展ポスター1年</a>
+              <a href="stippling.html">点描</a>
+              <a href="car.html">車広告</a>
+              <a href="calendar.html">カレンダー</a>
+              <a href="3d.html">3Dモデリング1年</a>
+
+              <div class="mobile-year">02 / 二年生</div>
+              <a href="poster2.html">作品展ポスター2年</a>
+              <a href="icon.html">50アイコン</a>
+              <a href="camp.html">キャンプカード</a>
+              <a href="newyear.html">年賀状</a>
+              <a href="3d2.html">3Dモデリング2年</a>
+            </div>
+          </div>
+
+          <a href="course.html" class="mobile-nav-link">
+            <span>Course</span>
+            <small>コース</small>
+          </a>
+
+          <a href="interview.html" class="mobile-nav-link">
+            <span>Interview</span>
+            <small>インタビュー</small>
+          </a>
+
+          <div class="mobile-menu-footer">
+          </div>
+
+        </div>
+      </nav>
+
+    </header>
+    <!-- メイン始まり -->
+    <main>
+      <h1 class="top-midashi dela-gothic-one-regular">コース紹介</h1>
+      <!-- ABOUT -->
+      <div class="box">
+        <h1 class="about">ABOUT</h1>
+        <h5 class="about-t">学生作品展について</h5>
+        <h6 class="about-p">私たち広島コンピュータ専門学校の学生は、日々 <br class="about-br">それぞれの
+          専門分野で知識と技術を学び、作品の制作へ励んでいます。
+          この作品展では、これまでの学びの成果を形にして発表する場です。
+          ご覧いただく皆様からの感想を通して、さらなる成長へ生かしていきたいと考えております。</h6>
+      </div>
+      <ul class="choice-btn">
+        <li><img src="img/computer.png" alt="コンピュータ系"></li>
+        <li><img src="img/game.png" alt="ゲーム系"></li>
+        <li><img src="img/design.png" alt="デザイン系"></li>
+        <li><img src="img/sound.png" alt="サウンド系"></li>
+      </ul>
+      <ul class="gallery">
+        <li class="computer-b kyoutu">
+          <div class="all">
+            <h2 class="midashi-co">コンピュータ系コース</h2>
+            <p>　IT系コースでは現場に即したシステム構築実習を行っています。
+              この授業で開発したPCやAndroid端末上で動く業務システム、
+              動くゲームやSNSなど、この1年間の制作成果を展示いたします。</p>
+            <h3 class="kyoutu">コース一覧</h3>
+            <ul class="co-li">
+              <li>システムエンジニアコース［SE専攻・AI専攻］</li>
+              <li>ネットワークセキュリティコース</li>
+              <li>ネットワークエンジニアコース</li>
+              <li>情報処理プログラムコース</li>
+              <li>オフィスビジネスコース</li>
+            </ul>
+          </div>
+        </li>
+        <li class="game-b kyoutu">
+          <div class="all">
+            <h2 class="midashi-ga">ゲーム系コース</h2>
+            <p>　ゲーム系コースではパソコン上で動くPCゲームだけでなく、
+              ゲームボードゲームや脱出ゲームといったアナログゲーム、２D、３Dの
+              グラフィック作品も展示しています。ぜひ体験してみてください。</p>
+            <h3 class="kyoutu">コース一覧</h3>
+            <ul class="ga-li">
+              <li>ゲームクリエイターコース</li>
+              <li>ゲームプログラムコース</li>
+              <li>CGクリエイターコース</li>
+              <li>ゲームCGコース</li>
+            </ul>
+          </div>
+        </li>
+        <li class="design-b kyoutu">
+          <div class="all">
+            <h2 class="midashi-de">デザイン系コース</h2>
+            <p>　イラスト・グラフィックデザイン・Webデザインのコースの特色ある
+              作品を展示しています。
+              イラストレーション、広告デザイン、ホームページデザインなど
+              多岐にわたるデザイン作品をご覧ください。</p>
+            <h3 class="kyoutu">コース一覧</h3>
+            <ul class="de-li">
+              <li>グラフィックデザインコース</li>
+              <li>イラストコース</li>
+              <li>Webデザインコース</li>
+            </ul>
+          </div>
+        </li>
+        <li class="sound-b kyoutu">
+          <div class="all">
+            <h2 class="midashi-so">サウンド系コース</h2>
+            <p>　1月23日(土)にコジマホールディングス西区民文化センターで
+              ライブを行います。
+              音響・照明・映像演出からステージセッティングまで、
+              出演者のステージを作り上げます。こうご期待ください。</p>
+            <h3 class="kyoutu">コース一覧</h3>
+            <ul class="so-li">
+              <li>音響技術コース</li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+    </main>
+    <!-- メイン終わり -->
+    <footer class="footer">
+
+      <div class="footer-inner">
+
+        <!-- キャラクター画像 -->
+        <div class="footer-character">
+          <img src="img/キャラクターイラスト.png" alt="キャラクター">
+        </div>
+
+        <!-- 右側のコンテンツ -->
+        <div class="footer-content">
+
+          <!-- SNSアイコン -->
+          <div class="sns-icons">
+
+            <a href="https://x.com/koshiki_hirocom" target="_blank"><img src="img/エックス.png" alt=""></a>
+
+            <a href="https://www.instagram.com/hirocomstagram/?utm_source=ig_web_button_share_sheet"
+              target="_blank"><img src="img/インスタグラム.png" alt=""></a>
+
+            <a href="https://www.youtube.com/@HirocomRobo" target="_blank" class="youtube"><img src="img/ユーチューブ.png"
+                alt=""></a>
+          </div>
+
+
+          <div class="hirocom">広島コンピュータ専門学校公式SNS</div>
+
+          <!-- ナビゲーション -->
+          <nav class="footer-nav">
+            <a href="index.html">Home</a>
+            <span>|</span>
+            <a href="course.html">Course</a>
+            <span>|</span>
+            <a href="work.html">Work</a>
+            <span>|</span>
+            <a href="interview.html">Interview</a>
+          </nav>
+
+        </div>
+
+      </div>
+
+    </footer>
+
+    <!-- ページトップへ戻るボタン -->
+    <a href="#" id="page-top" aria-label="ページの先頭へ戻る">
+      TOPへ
+    </a>
+
+    <!-- メインサイト終わり -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"
+      integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vivus/0.4.4/vivus.min.js"></script>
+    <script src="script/script.js"></script>
+    <script src="js/6-2-4.js"></script>
+    <script src="script/course.js"></script>
+</body>
+
+</html>

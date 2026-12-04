@@ -1,0 +1,20 @@
+/* ページ全体 */
+body {
+    background-image: linear-gradient(rgb(255, 255, 255), rgb(153, 226, 247) 61%, rgb(50, 197, 238));
+}
+
+.site-content {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* メインコンテンツ */
+main {
+    flex: 1;
+}
+
+/* フッター */
+.footer {
+    flex-shrink: 0;
+}

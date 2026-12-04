@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>学生作品展サイト2027</title>
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/work.css">
+</head>
+
+<body>
+
+  <!-- メインサイト始まり -->
+
+
+
+  <header class="header">
+    <div class="nav">
+
+      <!-- PC用ナビゲーション -->
+      <nav class="pc-nav">
+        <a href="index.html" class="nav-link">
+          <span class="nav-en">Home</span>
+          <span class="nav-ja">ホーム</span>
+        </a>
+
+        <a href="course.html" class="nav-link">
+          <span class="nav-en">Course</span>
+          <span class="nav-ja">コース</span>
+        </a>
+
+        <a href="work.html"><button id="csrBtn" class="work-nav" type="button">
+            <span class="nav-top">
+              <span class="nav-en">Work</span>
+              <span class="pc-arrow"></span>
+            </span>
+            <span class="nav-ja">ワーク</span>
+          </button></a>
+
+
+        <a href="interview.html" class="nav-link" id="int">
+          <span class="nav-en">Interview</span>
+          <span class="nav-ja">インタビュー</span>
+        </a>
+      </nav>
+
+      <!-- スマホ用ボタン -->
+      <div class="mobile-buttons">
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="メニューを開く" aria-controls="mobileMenu"
+          aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- PC用メガメニュー -->
+    <div class="mega-menu" id="megaMenu">
+      <div class="menu-inner">
+
+        <div class="menu-feature">
+          <a href="#">
+            <img src="../img/ポスターイラスト.jpg" alt="作品展ポスター">
+            <h2>作品一覧</h2>
+          </a>
+        </div>
+
+        <div class="menu-column">
+          <h3>一年生</h3>
+          <div class="menu-links">
+            <a href="poster1.html">作品展ポスター1年</a>
+            <a href="stippling.html">点描</a>
+            <a href="car.html">車広告</a>
+            <a href="calendar.html">カレンダー</a>
+            <a href="3d.html">3Dモデリング1年</a>
+
+          </div>
+        </div>
+
+        <div class="menu-column">
+          <h3>二年生</h3>
+          <div class="menu-links">
+            <a href="poster2.html">作品展ポスター2年</a>
+            <a href="icon.html">50アイコン</a>
+            <a href="camp.html">キャンプカード</a>
+            <a href="newyear.html">年賀状</a>
+            <a href="3d2.html">3Dモデリング2年</a></li>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 新しいスマホ用ナビゲーション -->
+    <nav class="mobile-menu" id="mobileMenu" aria-label="スマホ用メニュー" inert>
+      <div class="mobile-menu-inner">
+
+        <div class="mobile-menu-heading">
+          <span>MENU</span>
+          <small>学生作品展 2027</small>
+        </div>
+
+        <a href="index.html" class="mobile-nav-link">
+          <span>Home</span>
+          <small>ホーム</small>
+        </a>
+
+        <!-- Work アコーディオン -->
+        <div class="mobile-work" data-menu="work">
+          <button class="mobile-work-button" type="button" aria-expanded="false">
+            <span>Work</span>
+            <span class="mobile-work-right">
+              <small>作品</small>
+              <span class="mobile-arrow"></span>
+            </span>
+          </button>
+
+          <div class="mobile-work-content">
+            <a href="work.html">作品について<span>↗</span></a>
+
+            <div class="mobile-year">01 / 一年生</div>
+            <a href="poster1.html">作品展ポスター1年</a>
+            <a href="stippling.html">点描</a>
+            <a href="car.html">車広告</a>
+            <a href="calendar.html">カレンダー</a>
+            <a href="3d.html">3Dモデリング1年</a>
+
+            <div class="mobile-year">02 / 二年生</div>
+            <a href="poster2.html">作品展ポスター2年</a>
+            <a href="icon.html">50アイコン</a>
+            <a href="camp.html">キャンプカード</a>
+            <a href="newyear.html">年賀状</a>
+            <a href="3d2.html">3Dモデリング2年</a>
+          </div>
+        </div>
+
+        <a href="course.html" class="mobile-nav-link">
+          <span>Course</span>
+          <small>コース</small>
+        </a>
+
+        <a href="interview.html" class="mobile-nav-link">
+          <span>Interview</span>
+          <small>インタビュー</small>
+        </a>
+
+        <div class="mobile-menu-footer">
+        </div>
+
+      </div>
+    </nav>
+
+  </header>
+  <!-- メイン始まり -->
+  <div class="site-content">
+    <main>
+      <div class="box">
+        <h1 class="about">ABOUT</h1>
+        <h5 class="about-t">作品一覧について</h5>
+        <h6 class="about-p">このページではデザイン系コースの<br class="about-br">
+          学生たちが授業で作成した作品を<br class="about-br">
+          一部ご紹介します。
+      </div>
+      <!-- ポスター一年生 -->
+      <div class="poster">
+        <h1>作品展ポスター1年</h1>
+        <img src="img/作品展ポスター１年/15.jpg" alt="">
+        <a href="poster1.html">
+          <h2 class="list">一覧はこちらから▶︎</h2>
+        </a>
+      </div>
+      <!-- ポスター二年生 -->
+      <div class="poster" id="poster2">
+        <h1>作品展ポスター2年</h1>
+        <img src="img/作品展ポスター２年/02.jpg" alt="">
+        <a href="poster2.html">
+          <h2 class="list">一覧はこちらから▶︎</h2>
+        </a>
+      </div>
+    </main>
+    <!-- メイン終わり -->
+    <footer class="footer">
+
+      <div class="footer-inner">
+
+        <!-- キャラクター画像 -->
+        <div class="footer-character">
+          <img src="img/キャラクターイラスト.png" alt="キャラクター">
+        </div>
+
+        <!-- 右側のコンテンツ -->
+        <div class="footer-content">
+
+          <!-- SNSアイコン -->
+          <div class="sns-icons">
+
+            <a href="https://x.com/koshiki_hirocom" target="_blank"><img src="img/エックス.png" alt=""></a>
+
+            <a href="https://www.instagram.com/hirocomstagram/?utm_source=ig_web_button_share_sheet"
+              target="_blank"><img src="img/インスタグラム.png" alt=""></a>
+
+            <a href="https://www.youtube.com/@HirocomRobo" target="_blank" class="youtube"><img src="img/ユーチューブ.png"
+                alt=""></a>
+          </div>
+
+          <div class="hirocom">広島コンピュータ専門学校公式SNS</div>
+
+          <!-- ナビゲーション -->
+          <nav class="footer-nav">
+            <a href="index.html">Home</a>
+            <span>|</span>
+            <a href="course.html">Course</a>
+            <span>|</span>
+            <a href="work.html">Work</a>
+            <span>|</span>
+            <a href="interview.html">Interview</a>
+          </nav>
+        </div>
+
+      </div>
+
+    </footer>
+
+    <!-- ページトップへ戻るボタン -->
+    <a href="#" id="page-top" aria-label="ページの先頭へ戻る">
+      TOPへ
+    </a>
+
+    <!-- メインサイト終わり -->
+    <script src="script/script.js"></script>
+</body>
+
+</html>
