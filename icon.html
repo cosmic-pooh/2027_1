@@ -188,8 +188,18 @@
       <!-- 右側の作品ギャラリー -->
       <section class="works-gallery">
 
-        <h1>50アイコン<span>(グラフィックデザイン、ウェブデザイン)</span></h1>
-        <div class="concept">好きなものをアイコンで表現、誇張や省略を考えて、それが何かが伝わる形を考える
+               <div class="work-heading">
+
+          <h1>50アイコン</h1>
+
+          <p class="work-course">
+            グラフィックデザイン・ウェブデザイン
+          </p>
+
+          <p class="work-description">
+            自分の好きなものをモチーフに、特徴の誇張と不要な要素の省略を突き詰め、一目で正体が伝わるアイコンへと昇華させた作品。
+          </p>
+
         </div>
 
         <div class="works-grid">
@@ -263,6 +273,12 @@
 
     <!-- メインサイト終わり -->
     <script src="script/script.js"></script>
+    <!-- 画像拡大表示 -->
+<dialog id="image-modal" class="image-modal">
+    <button type="button" class="modal-close"
+        aria-label="閉じる">×</button>
+    <img id="modal-image" alt="">
+</dialog>
 </body>
 
 </html>

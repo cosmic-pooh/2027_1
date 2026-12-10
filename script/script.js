@@ -251,3 +251,78 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
+
+/* ==========================
+   作品画像の拡大表示
+========================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const modal = document.getElementById("image-modal");
+    const modalImage = document.getElementById("modal-image");
+    const images = document.querySelectorAll(".works-grid img");
+
+    if (!modal || !modalImage) return;
+
+    const closeButton = modal.querySelector(".modal-close");
+
+    // 画像を拡大する
+    images.forEach(function (image) {
+
+        function openImage() {
+            modalImage.src = image.currentSrc || image.src;
+            modalImage.alt = image.alt;
+
+            modal.showModal();
+            document.body.classList.add("modal-open");
+        }
+
+        image.addEventListener("click", openImage);
+
+        // キーボード操作にも対応
+        image.tabIndex = 0;
+        image.setAttribute("role", "button");
+
+        image.addEventListener("keydown", function (e) {
+            if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                openImage();
+            }
+        });
+    });
+
+    // ×ボタンで閉じる
+    closeButton.addEventListener("click", function () {
+        modal.close();
+    });
+
+    // 画像の外側をクリックすると閉じる
+    modal.addEventListener("click", function (e) {
+        if (e.target === modal) {
+            modal.close();
+        }
+    });
+
+    // 閉じたときにスクロールを解除
+    modal.addEventListener("close", function () {
+        document.body.classList.remove("modal-open");
+    });
+
+});
+
+function adjustPageTop() {
+   const button = document.getElementById("page-top");
+   const footer = document.querySelector("footer");
+   if (!button || !footer) return;
+   if (window.innerWidth <= 767) {
+       const footerTop = footer.getBoundingClientRect().top;
+       const windowHeight = window.innerHeight;
+       const overlap = windowHeight - footerTop;
+       button.style.bottom = Math.max(15, overlap + 15) + "px";
+   } else {
+       button.style.bottom = "";
+   }
+}
+window.addEventListener("scroll", adjustPageTop);
+window.addEventListener("resize", adjustPageTop);
+window.addEventListener("load", adjustPageTop);

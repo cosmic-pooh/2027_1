@@ -187,11 +187,20 @@
 
       <!-- 右側の作品ギャラリー -->
       <section class="works-gallery">
+      <div class="work-heading">
 
-        <h1>点描1年<span>(グラフィックデザイン、イラスト、ウェブデザイン)</span></h1>
-        <div class="concept">写真をトレースし、６種類のペンを使い分けて点描で表現した。<br>
-          グレースケールの濃淡を捉える観察眼と、根気よく仕上げる集中力を活かして制作した。
-        </div>
+
+    <h1>点描</h1>
+
+    <p class="work-course">
+        グラフィックデザイン・イラスト・ウェブデザイン
+    </p>
+
+    <p class="work-description">
+        写真をトレースし、６種類のペンを使い分けて点描で表現した。
+グレースケールの濃淡を捉える観察眼と、根気よく仕上げる集中力を活かして制作した。
+    </p>
+</div>
 
         <div class="works-grid">
 
@@ -275,6 +284,12 @@
 
     <!-- メインサイト終わり -->
     <script src="script/script.js"></script>
+    <!-- 画像拡大表示 -->
+<dialog id="image-modal" class="image-modal">
+    <button type="button" class="modal-close"
+        aria-label="閉じる">×</button>
+    <img id="modal-image" alt="">
+</dialog>
 </body>
 
 </html>

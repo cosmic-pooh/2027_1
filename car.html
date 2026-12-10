@@ -187,9 +187,18 @@
 
       <!-- 右側の作品ギャラリー -->
       <section class="works-gallery">
+        <div class="work-heading">
 
-        <h1>車広告1年<span>(グラフィックデザイン、ウェブデザイン)</span></h1>
-        <div class="concept">完成イメージを緻密に想定し、最適な構図を計算して撮影した作品。
+          <h1>車広告</h1>
+
+          <p class="work-course">
+            グラフィックデザイン・ウェブデザイン
+          </p>
+
+          <p class="work-description">
+            完成イメージを緻密に想定し、最適な構図を計算して撮影した作品。
+          </p>
+
         </div>
 
         <div class="works-grid">
@@ -264,6 +273,12 @@
 
     <!-- メインサイト終わり -->
     <script src="script/script.js"></script>
+    <!-- 画像拡大表示 -->
+<dialog id="image-modal" class="image-modal">
+    <button type="button" class="modal-close"
+        aria-label="閉じる">×</button>
+    <img id="modal-image" alt="">
+</dialog>
 </body>
 
 </html>

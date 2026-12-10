@@ -186,11 +186,22 @@
       </aside>
 
       <!-- 右側の作品ギャラリー -->
-      <section class="works-gallery">
+        <section class="works-gallery">
 
-        <h1>作品展ポスター1年<span>(グラフィックデザイン、イラスト、ウェブデザイン)</span></h1>
-        <div class="concept">コンセプト、ラフスケッチ、メインビジュアル、
-          文字組み、レイアウト全体のバランスを考え学生作品展ポスターを完成させる。
+        <div class="work-heading">
+
+            <h1>3Dモデリング2年</h1>
+
+            <p class="work-course">
+                ゲームCG
+            </p>
+
+            <p class="work-description">
+                Mayaを使ったモデリング、表面材質の設定、
+                アニメーションといった高度な技術の習得を目指し、
+                その集大成として制作した作品。
+            </p>
+
         </div>
 
         <div class="works-grid">
@@ -261,6 +272,12 @@
 
     <!-- メインサイト終わり -->
     <script src="script/script.js"></script>
+    <!-- 画像拡大表示 -->
+<dialog id="image-modal" class="image-modal">
+    <button type="button" class="modal-close"
+        aria-label="閉じる">×</button>
+    <img id="modal-image" alt="">
+</dialog>
 </body>
 
 </html>
