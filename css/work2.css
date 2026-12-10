@@ -80,7 +80,7 @@ main{
 .works-gallery {
     flex: 1;
     min-width: 0;
-    padding-top: 100px;
+    padding-top: 40px;
 }
 
 .works-gallery h1 {
@@ -411,4 +411,20 @@ body.modal-open {
         width: 5px;
         height: 60px;
     }
+}
+
+h2{
+    margin-top: 0;
+    margin-bottom: 50px;
+}
+
+.contest-label {
+    font-size: clamp(14px, 1.5vw, 22px);
+    font-weight: bold;
+    color: #535F91;
+    letter-spacing: 1px;
+    border-left: 5px solid #2bbfdd;
+    padding-left: 12px;
+    margin: 0 0 10px;
+    line-height: 1.6;
 }
