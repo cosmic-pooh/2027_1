@@ -945,3 +945,14 @@ nav a {
 .footer-nav a:hover{
   color: #FFF131;
 }
+
+@media screen and (max-width: 767px) {
+
+    #page-top {
+        position: fixed;
+        right: 10px;
+        bottom: 15px;
+        z-index: 100;
+    }
+}
+ 

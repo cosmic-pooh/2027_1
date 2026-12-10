@@ -170,7 +170,7 @@ nav a {
 
 .menu-feature img {
   display: block;
-  width: 100%;
+  width: 80%;
   /* height: 200px; */
   object-fit: cover;
 }
@@ -647,6 +647,9 @@ nav a {
   .sns-icons a.youtube {
     width: 40px;
   }
+  .footer{
+    padding-top: 0;
+  }
 }
 
 
@@ -864,3 +867,89 @@ nav a {
   color: #FFF131;
 }
 
+/* ヘッダーを優先して表示 */
+.header {
+    z-index: 1000;
+}
+
+/* TOPへ戻るボタン */
+#page-top {
+    z-index: 100;
+}
+
+/* スマホ用ナビゲーション */
+.mobile-menu {
+    z-index: 1001;
+}
+
+/* ハンバーガーボタン */
+.menu-toggle {
+    z-index: 1002;
+}
+
+
+@media screen and (max-width: 767px) {
+
+    body.menu-open #page-top {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+
+    #page-top {
+        position: fixed;
+        right: 10px;
+        bottom: 15px;
+        z-index: 100;
+    }
+}
+
+.mega-menu .menu-inner {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 70px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.mega-menu .menu-feature {
+    width: 160px;
+    flex: 0 0 160px;
+    margin: 0;
+    text-align: center;
+}
+
+.mega-menu .menu-feature a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.mega-menu .menu-feature img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+}
+
+.mega-menu .menu-feature h2 {
+    width: 100%;
+    text-align: center;
+    margin: 10px 0 0;
+    padding: 0;
+}
+
+.mega-menu .menu-column {
+    flex: 0 1 220px;
+    width: 220px;
+    margin: 0;
+}
+ 

@@ -160,7 +160,7 @@ h6.about-p {
     background-color: #535F91;
     border: 6px solid #FFFFFF;
     border-radius: 50px;
-    width: 20%;
+    /* width: 20%; */
     color: #FFFFFF;
     text-align: center;
     padding: 20px 0;
@@ -267,7 +267,7 @@ figure:hover {
 
 .main-menu li {
     flex: 1 1 auto;
-    margin: 80px 100px;
+    margin: 50px;
     background-color: #535F91;
     border-radius: 7px;
     padding: 40px;
@@ -300,3 +300,69 @@ figure {
     display: flex;
     justify-content: center;
 }
+
+@media screen and (max-width: 767px) {
+
+    body.menu-open #page-top {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+
+    #page-top {
+        position: fixed;
+        right: 10px;
+        bottom: 15px;
+        z-index: 100;
+    }
+}
+
+.mega-menu .menu-inner {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 70px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.mega-menu .menu-feature {
+    width: 160px;
+    flex: 0 0 160px;
+    margin: 0;
+    text-align: center;
+}
+
+.mega-menu .menu-feature a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.mega-menu .menu-feature img {
+    display: block;
+    width: 80%;
+    height: auto;
+    margin: 0;
+}
+
+.mega-menu .menu-feature h2 {
+    width: 100%;
+    text-align: center;
+    margin: 10px 0 0;
+    padding: 0;
+}
+
+.mega-menu .menu-column {
+    flex: 0 1 220px;
+    width: 220px;
+    margin: 0;
+}
+ 
