@@ -1,3 +1,17 @@
+
+// スクロール位置の自動復元を無効化
+if ("scrollRestoration" in history) {
+    history.scrollRestoration = "manual";
+}
+
+// ページ読み込み完了時に一番上へ移動
+window.addEventListener("load", () => {
+    window.scrollTo({
+        top: 0,
+        left: 0,
+        behavior: "instant"
+    });
+});
 window.addEventListener("load", function () {
 
     const loading = document.getElementById("loading");
@@ -87,10 +101,6 @@ window.addEventListener("load", function () {
 
 });
 
-/* ==========================
-   PC用メガメニュー
-========================== */
-
 const csrBtn = document.getElementById("csrBtn");
 const megaMenu = document.getElementById("megaMenu");
 const header = document.querySelector(".header");
@@ -115,9 +125,6 @@ if (csrBtn && megaMenu && header) {
     });
 }
 
-/* ====================================
-   NEW MOBILE NAVIGATION
-==================================== */
 
 const menuToggle = document.getElementById("menuToggle");
 const mobileMenu = document.getElementById("mobileMenu");
@@ -252,10 +259,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 
-/* ==========================
-   作品画像の拡大表示
-========================== */
-
 document.addEventListener("DOMContentLoaded", function () {
 
     const modal = document.getElementById("image-modal");
@@ -327,36 +330,147 @@ window.addEventListener("scroll", adjustPageTop);
 window.addEventListener("resize", adjustPageTop);
 window.addEventListener("load", adjustPageTop);
 
+
 document.addEventListener("DOMContentLoaded", () => {
 
     if (!("IntersectionObserver" in window)) return;
 
-    const targets = document.querySelectorAll(
-        ".work-heading, .works-grid img"
-    );
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-    const observer = new IntersectionObserver((entries) => {
+    const targets = document.querySelectorAll(`
+        main .work-heading,
+        main .works-grid img,
+        main .box,
+        main .poster h1,
+        main .poster img,
+        main .poster .list,
+        main .day,
+        main .time,
+        main .live-img,
+        main .live-link,
+        main .main-menu > li,
+        main .map,
+        main .top-midashi,
+        main .choice-btn img
+    `);
 
-        entries.forEach((entry) => {
+    const observer = new IntersectionObserver(entries => {
+
+        entries.forEach(entry => {
+
             if (entry.isIntersecting) {
-                entry.target.classList.add("is-visible");
+                entry.target.classList.add("exhibit-shown");
                 observer.unobserve(entry.target);
             }
+
         });
 
     }, {
-        threshold: 0.1
+        threshold: 0.05
     });
+    targets.forEach((el, i) => {
 
-    targets.forEach((target, index) => {
-        target.classList.add("scroll-reveal");
+        el.classList.add("exhibit-reveal");
 
-        target.style.setProperty(
-            "--reveal-delay",
-            `${(index % 3) * 0.12}s`
+        el.style.setProperty(
+            "--exhibit-delay",
+            `${(i % 4) * 100}ms`
         );
 
-        observer.observe(target);
     });
+
+    function startAnimation() {
+        targets.forEach(el => observer.observe(el));
+    }
+
+    const loading = document.getElementById("loading");
+    const siteContent = document.querySelector(".site-content");
+
+    if (!loading || !siteContent) {
+        startAnimation();
+        return;
+    }
+
+    const watcher = new MutationObserver(() => {
+
+        if (siteContent.classList.contains("is-visible")) {
+
+            watcher.disconnect();
+
+            startAnimation();
+
+        }
+
+    });
+
+    watcher.observe(siteContent, {
+        attributes: true,
+        attributeFilter: ["class"]
+    });
+
+    if (siteContent.classList.contains("is-visible")) {
+        watcher.disconnect();
+        startAnimation();
+    }
+
+});
+
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const sidebar = document.querySelector(".works-sidebar");
+
+    if (!sidebar || sidebar.querySelector(".works-toggle")) return;
+
+    const mobile = window.matchMedia("(max-width: 767px)");
+
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "works-toggle";
+
+    button.innerHTML = `
+        作品一覧
+        <span class="works-toggle-arrow" aria-hidden="true"></span>
+    `;
+
+    
+    const panel = document.createElement("div");
+    panel.className = "works-menu-panel";
+    panel.id = "works-menu-panel";
+
+    const inner = document.createElement("div");
+    inner.className = "works-menu-inner";
+
+    sidebar.querySelectorAll(":scope > div").forEach(column => {
+        inner.appendChild(column);
+    });
+
+    panel.appendChild(inner);
+    sidebar.append(button, panel);
+
+    button.setAttribute("aria-controls", panel.id);
+
+    function setOpen(open) {
+        sidebar.classList.toggle("is-collapsed", !open);
+        button.setAttribute("aria-expanded", String(open));
+        panel.inert = !open;
+    }
+
+    setOpen(!mobile.matches);
+
+    button.addEventListener("click", () => {
+        setOpen(sidebar.classList.contains("is-collapsed"));
+    });
+
+
+    mobile.addEventListener("change", () => {
+        setOpen(!mobile.matches);
+    });
+
+
+    document.getElementById("menuToggle")
+        ?.addEventListener("click", () => {
+            if (mobile.matches) setOpen(false);
+        });
 
 });
