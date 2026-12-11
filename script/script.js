@@ -326,3 +326,37 @@ function adjustPageTop() {
 window.addEventListener("scroll", adjustPageTop);
 window.addEventListener("resize", adjustPageTop);
 window.addEventListener("load", adjustPageTop);
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    if (!("IntersectionObserver" in window)) return;
+
+    const targets = document.querySelectorAll(
+        ".work-heading, .works-grid img"
+    );
+
+    const observer = new IntersectionObserver((entries) => {
+
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+            }
+        });
+
+    }, {
+        threshold: 0.1
+    });
+
+    targets.forEach((target, index) => {
+        target.classList.add("scroll-reveal");
+
+        target.style.setProperty(
+            "--reveal-delay",
+            `${(index % 3) * 0.12}s`
+        );
+
+        observer.observe(target);
+    });
+
+});
