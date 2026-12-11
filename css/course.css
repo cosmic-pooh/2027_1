@@ -47,7 +47,7 @@ main {
     border: 10px solid;
     border-image: linear-gradient(to right, #19a5fb, #faf31c, #e927dc) 1;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
-    height: 440px;
+    height: 400px;
     margin-inline: auto;
     max-width: 700px;
     width: auto;
@@ -242,6 +242,7 @@ h3 {
     left: 0%;
     width: 600px;
     height: 800px;
+    margin: 0 auto;
 }
 
 @media screen and (max-width: 767px) {
