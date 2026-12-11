@@ -5,6 +5,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>学生作品展サイト2027</title>
+  <!-- reset.css modern-css-reset -->
+  <link rel="stylesheet" href="https://unpkg.com/modern-css-reset/dist/reset.min.css" />
   <link rel="stylesheet" href="css/normalize.css">
   <!-- reset.css ress -->
   <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css" />
@@ -26,26 +28,25 @@
 
         <!-- PC用ナビゲーション -->
         <nav class="pc-nav">
-          <a href="index.html" class="nav-link">
+          <a href="#home" class="nav-link">
             <span class="nav-en">Home</span>
             <span class="nav-ja">ホーム</span>
           </a>
 
-          <a href="course.html" class="nav-link">
-            <span class="nav-en">Course</span>
-            <span class="nav-ja">コース</span>
+          <button id="csrBtn" class="work-nav" type="button">
+            <span class="nav-top">
+              <span class="nav-en">Work</span>
+              <span class="pc-arrow"></span>
+            </span>
+            <span class="nav-ja">ワーク</span>
+          </button>
+
+          <a href="#about" class="nav-link">
+            <span class="nav-en">About</span>
+            <span class="nav-ja">アバウト</span>
           </a>
 
-          <a href="work.html"><button id="csrBtn" class="work-nav" type="button">
-              <span class="nav-top">
-                <span class="nav-en">Work</span>
-                <span class="pc-arrow"></span>
-              </span>
-              <span class="nav-ja">ワーク</span>
-            </button></a>
-
-
-          <a href="interview.html" class="nav-link" id="int">
+          <a href="#about" class="nav-link" id="int">
             <span class="nav-en">Interview</span>
             <span class="nav-ja">インタビュー</span>
           </a>
@@ -77,23 +78,25 @@
           <div class="menu-column">
             <h3>一年生</h3>
             <div class="menu-links">
-              <a href="poster1.html">作品展ポスター1年</a>
-              <a href="stippling.html">点描</a>
-              <a href="car.html">車広告</a>
-              <a href="calendar.html">カレンダー</a>
-              <a href="3d.html">3Dモデリング1年</a>
-
+              <a href="#">作品展ポスター1年</a>
+              <a href="#">点描</a>
+              <a href="#">車広告</a>
+              <!-- <a href="#">ウェブデザイン</a> -->
             </div>
           </div>
 
           <div class="menu-column">
             <h3>二年生</h3>
             <div class="menu-links">
-              <a href="poster2.html">作品展ポスター2年</a>
-              <a href="icon.html">Icon' 50</a>
-              <a href="camp.html">会員証カードデザイン</a>
-              <a href="newyear.html">年賀状</a>
-              <a href="3d2.html">3Dモデリング2年</a></li>
+              <a href="#">作品展ポスター2年</a>
+              <!-- <a href="#">中吊り広告</a> -->
+              <a href="#">50アイコン</a>
+              <!-- <a href="#">LINEスタンプ</a>
+              <a href="#">雑誌</a> -->
+              <a href="#">キャンプカード</a>
+              <!-- <a href="#">パッケージデザイン</a> -->
+              <a href="#">年賀状</a>
+              <a href="#">3Dモデリング</a>
             </div>
           </div>
 
@@ -109,10 +112,11 @@
             <small>学生作品展 2027</small>
           </div>
 
-          <a href="index.html" class="mobile-nav-link">
+          <a href="#" class="mobile-nav-link">
             <span>Home</span>
             <small>ホーム</small>
           </a>
+
           <!-- Work アコーディオン -->
           <div class="mobile-work" data-menu="work">
             <button class="mobile-work-button" type="button" aria-expanded="false">
@@ -124,24 +128,26 @@
             </button>
 
             <div class="mobile-work-content">
-              <a href="work.html">作品について<span>↗</span></a>
+              <a href="#">作品一覧<span>↗</span></a>
 
               <div class="mobile-year">01 / 一年生</div>
-              <a href="poster1.html">作品展ポスター1年</a>
-              <a href="stippling.html">点描</a>
-              <a href="car.html">車広告</a>
-              <a href="calendar.html">カレンダー</a>
-              <a href="3d.html">3Dモデリング1年</a>
+              <a href="#">作品展ポスター</a>
+              <a href="#">点描</a>
+              <a href="#">車広告</a>
+              <!-- <a href="#">ウェブデザイン</a> -->
 
               <div class="mobile-year">02 / 二年生</div>
-              <a href="poster2.html">作品展ポスター2年</a>
-              <a href="icon.html">Icon' 50</a>
-              <a href="camp.html">会員証カードデザイン</a>
-              <a href="newyear.html">年賀状</a>
-              <a href="3d2.html">3Dモデリング2年</a>
+              <a href="#">作品展ポスター</a>
+              <!-- <a href="#">中吊り広告</a> -->
+              <a href="#">50アイコン</a>
+              <!-- <a href="#">LINEスタンプ</a>
+              <a href="#">雑誌</a> -->
+              <a href="#">キャンプカード</a>
+              <!-- <a href="#">パッケージデザイン</a> -->
+              <a href="#">年賀状</a>
+              <a href="#">3Dモデリング</a>
             </div>
           </div>
-
 
           <a href="#" class="mobile-nav-link">
             <span>Course</span>
@@ -167,10 +173,10 @@
       <div class="box">
         <h1 class="about">ABOUT</h1>
         <h5 class="about-t">学生作品展について</h5>
-        <h6 class="about-p">私たち広島コンピュータ専門学校の学生は、日々
-          それぞれの 専門分野で知識と技術を学び、作品の制作へ励んでいます。 この作品展では、これまでの学びの
-          成果を形にして発表する場です。 ご覧いただく皆様からの感想を通して、さらなる成長へ活かしていきたいと考えております。
-        </h6>
+        <h6 class="about-p">私たち広島コンピュータ専門学校の学生は、日々 <br>それぞれの
+          専門分野で知識と技術を学び、作品の制作へ励んでいます。
+          この作品展では、これまでの学びの成果を形にして発表する場です。
+          ご覧いただく皆様からの感想を通して、さらなる成長へ生かしていきたいと考えております。</h6>
       </div>
       <ul class="choice-btn">
         <li><img src="img/computer.png" alt="コンピュータ系"></li>
@@ -182,9 +188,9 @@
         <li class="computer-b kyoutu">
           <div class="all">
             <h2 class="midashi-co">コンピュータ系コース</h2>
-            <p>IT系コースでは現場に即したシステム構築実習を行っています。
+            <p>　IT系コースでは現場に即したシステム構築実習を行っています。
               この授業で開発したPCやAndroid端末上で動く業務システム、
-              Web上で動くゲームやSNSなど、この1年間の制作成果を展示いたします。</p>
+              動くゲームやSNSなど、この1年間の制作成果を展示いたします。</p>
             <h3 class="kyoutu">コース一覧</h3>
             <ul class="co-li">
               <li>システムエンジニアコース<br>[SE専攻・AI専攻]</li>
@@ -198,8 +204,9 @@
         <li class="game-b kyoutu">
           <div class="all">
             <h2 class="midashi-ga">ゲーム系コース</h2>
-            <p>ゲーム系コースではパソコン上で動くPCゲームだけでなく、
-              ボードゲームや脱出ゲームといったアナログゲーム、２D、３Dのグラフィック作品も展示しています。ぜひ体験してみてください。</p>
+            <p>　ゲーム系コースではパソコン上で動くPCゲームだけでなく、
+              ゲームボードゲームや脱出ゲームといったアナログゲーム、２D、３Dの
+              グラフィック作品も展示しています。ぜひ体験してみてください。</p>
             <h3 class="kyoutu">コース一覧</h3>
             <ul class="ga-li">
               <li>ゲームクリエイターコース</li>
@@ -212,8 +219,10 @@
         <li class="design-b kyoutu">
           <div class="all">
             <h2 class="midashi-de">デザイン系コース</h2>
-            <p>イラスト・グラフィックデザイン・Webデザインの各コースの特色ある作品を展示しています。
-              イラストレーション、広告デザイン、ホームページデザインなど多岐にわたるデザイン作品をご覧ください。</p>
+            <p>　イラスト・グラフィックデザイン・Webデザインのコースの特色ある
+              作品を展示しています。
+              イラストレーション、広告デザイン、ホームページデザインなど
+              多岐にわたるデザイン作品をご覧ください。</p>
             <h3 class="kyoutu">コース一覧</h3>
             <ul class="de-li">
               <li>グラフィックデザインコース</li>
@@ -225,10 +234,10 @@
         <li class="sound-b kyoutu">
           <div class="all">
             <h2 class="midashi-so">サウンド系コース</h2>
-            <p>1月23日(土)に小島ホールディングス西区民文化センターで
+            <p>　1月23日(土)に小島ホールディングス西区民文化センターで
               ライブを行います。
               音響・照明・映像演出からステージセッティングまで、
-              出演者のステージを作り上げます。乞うご期待ください。</p>
+              出演者のステージを作り上げます。こうご期待ください。</p>
             <h3 class="kyoutu">コース一覧</h3>
             <ul class="so-li">
               <li>音響技術コース</li>
@@ -253,13 +262,11 @@
           <!-- SNSアイコン -->
           <div class="sns-icons">
 
-            <a href="https://x.com/koshiki_hirocom" target="_blank"><img src="img/エックス.png" alt=""></a>
+            <a href="" target="_blank"><img src="img/エックス.png" alt=""></a>
 
-            <a href="https://www.instagram.com/hirocomstagram/?utm_source=ig_web_button_share_sheet"
-              target="_blank"><img src="img/インスタグラム.png" alt=""></a>
+            <a href="" target="_blank"><img src="img/インスタグラム.png" alt=""></a>
 
-            <a href="https://www.youtube.com/@HirocomRobo" target="_blank" class="youtube"><img src="img/ユーチューブ.png"
-                alt=""></a>
+            <a href="" target="_blank" class="youtube"><img src="img/ユーチューブ.png" alt=""></a>
           </div>
 
           <div class="hirocom">広島コンピュータ専門学校公式SNS</div>
@@ -291,8 +298,8 @@
       integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/vivus/0.4.4/vivus.min.js"></script>
     <script src="script/script.js"></script>
-    <script src="course/js/6-2-4.js"></script>
-    <script src="course/js/course.js"></script>
+    <script src="js/6-2-4.js"></script>
+    <script src="js/course.js"></script>
 </body>
 
 </html>
