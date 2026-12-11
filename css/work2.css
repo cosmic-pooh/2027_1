@@ -11,16 +11,11 @@ body {
     justify-content: right;
 }
 
-
-main{
-   margin-top: 150px;
+main {
+    margin-top: 150px;
 }
 
-@media screen and (max-width: 767px){
-    main{
-   padding-top: 0px;
-}
-}
+
 
 .works-main {
     display: flex;
@@ -33,9 +28,9 @@ main{
 }
 
 .works-sidebar {
-    
-  box-shadow:
-    0 10px 40px rgba(0, 0, 0, 0.08);
+
+    box-shadow:
+        0 10px 40px rgba(0, 0, 0, 0.08);
     width: 27%;
     flex-shrink: 0;
     background-color: #FFFFFF;
@@ -85,7 +80,7 @@ main{
 
 .works-gallery h1 {
     font-size: clamp(28px, 5vw, 60px);
-    margin:0 0 20px;
+    margin: 0 0 20px;
     color: #535F91;
 }
 
@@ -106,27 +101,25 @@ main{
     opacity: 0.7;
 }
 
-    .works-sidebar {
-        position: sticky;
-        top: 100px;
-    }
+.works-sidebar {
+    position: sticky;
+    top: 100px;
+}
 
 @media screen and (max-width: 767px) {
 
-    .pc-nav{
+    .pc-nav {
         display: none;
     }
 
     .works-main {
         flex-direction: column;
-        padding: 80px 15px 50px;
+        padding: 110px 15px 50px;
+        margin-top: 0;
         gap: 30px;
     }
 
-    .works-sidebar {
-        width: 100%;
-        padding: 20px;
-    }
+
 
     .works-sidebar h2 {
         font-size: 24px;
@@ -155,52 +148,27 @@ main{
         gap: 10px;
     }
 }
-@media screen and (max-width: 767px) {
-
-    .works-sidebar {
-        position: sticky;
-        top: 0;
-        z-index: 10;
-    }
-
-    main{
-        margin-top: 0;
-    }
-
-    .works-sidebar{
-        display: flex;
-        flex-wrap: wrap;
-    }
-
-    .works-sidebar .work{
-        flex-basis: 100%;
-    }
-
-    .works-sidebar > div {
-        flex: 1;
-    }
 
 
 
-}
-
-h1 span{
+h1 span {
     font-size: 30px;
 }
 
-.concept{
+.concept {
     font-size: 27px;
     margin-bottom: 20px;
 }
 
-@media screen and (max-width: 767px){
-    .concept{
-    font-size: 15px;
-    margin-bottom: 10px;
-}
-h1 span{
-    font-size: 15px;
-}
+@media screen and (max-width: 767px) {
+    .concept {
+        font-size: 15px;
+        margin-bottom: 10px;
+    }
+
+    h1 span {
+        font-size: 15px;
+    }
 }
 
 /* 作品画像のカーソル */
@@ -276,6 +244,7 @@ body.modal-open {
     from {
         opacity: 0;
     }
+
     to {
         opacity: 1;
     }
@@ -348,7 +317,6 @@ body.modal-open {
     color: #535f91;
 }
 
-
 .work-heading .work-label {
     display: block;
     font-size: 14px;
@@ -413,7 +381,7 @@ body.modal-open {
     }
 }
 
-h2{
+h2 {
     margin-top: 0;
     margin-bottom: 50px;
 }
@@ -430,24 +398,22 @@ h2{
 }
 
 
-.scroll-reveal {
-    opacity: 0;
-    translate: 0 30px;
-    transition:
-        opacity 0.8s ease,
-        translate 0.8s cubic-bezier(0.22, 1, 0.36, 1);
-    transition-delay: var(--reveal-delay, 0s);
-}
 
-.scroll-reveal.is-visible {
-    opacity: 1;
-    translate: 0 0;
+.works-toggle { display: none; }
+.works-menu-panel, .works-menu-inner { display: contents; }
+@media (max-width: 767px) {
+    .works-sidebar { position: fixed; top: 20px; left: 15px; width: calc(100% - 110px); z-index: 1001; margin: 0; padding: 0; border-radius: 30px; overflow: hidden; }
+    .works-sidebar > h2.work { display: none; }
+    .works-toggle { display: flex; align-items: center; justify-content: center; gap: 12px; width: 100%; height: 60px; padding: 0; border: 0; border-radius: 30px; background: #535F91; color: white; font-size: 18px; font-weight: bold; cursor: pointer; }
+    .works-toggle-arrow { width: 9px; height: 9px; border-right: 2px solid white; border-bottom: 2px solid white; transform: rotate(225deg); transition: transform .3s ease; }
+    .works-sidebar.is-collapsed .works-toggle-arrow { transform: rotate(45deg); }
+    .works-sidebar > .works-menu-panel { display: grid; grid-template-rows: 1fr; transition: grid-template-rows .35s ease, opacity .25s ease; }
+    .works-menu-inner { display: flex; min-height: 0; overflow: auto; max-height: 65dvh; }
+    .works-menu-inner > div { flex: 1; min-width: 0; padding: 15px 10px; }
+    .works-sidebar.is-collapsed .works-menu-panel { grid-template-rows: 0fr; opacity: 0; pointer-events: none; }
+    .works-sidebar.is-collapsed .works-menu-inner { overflow: hidden; }
+    body.menu-open .works-sidebar { visibility: hidden; pointer-events: none; }
 }
-
 @media (prefers-reduced-motion: reduce) {
-    .scroll-reveal {
-        opacity: 1;
-        translate: none;
-        transition: none;
-    }
+    .works-menu-panel, .works-toggle-arrow { transition: none !important; }
 }

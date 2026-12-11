@@ -17,11 +17,9 @@ body {
 
 @media screen and (max-width: 767px) {
   body {
-    font-size: clamp(1rem, 0.8m + 1vw, 1.5rem);
+    font-size: clamp(1rem, 0.8rem + 1vw, 1.5rem);
   }
 }
-
-
 
 /* ヘッダー */
 .header {
@@ -71,7 +69,7 @@ body {
   text-decoration: none;
 }
 
-/* Workの英語と矢印 */
+
 .work-nav .nav-top {
   display: flex;
   align-items: center;
@@ -110,13 +108,10 @@ nav a {
   padding-right: 50px;
 }
 
-
-
 .mega-menu a {
   color: #000000;
   text-decoration: none;
 }
-
 
 /* メニューの中身 */
 /* メガメニュー全体 */
@@ -136,7 +131,6 @@ nav a {
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
   z-index: 1001;
 }
-
 
 /* メガメニュー表示時 */
 .mega-menu.show {
@@ -222,13 +216,6 @@ nav a {
 }
 
 
-
-
-
-
-
-/* illust背景 */
-
 .illust {
   position: relative;
   width: 100%;
@@ -260,7 +247,7 @@ nav a {
   font-family: Quicksand, sans-serif;
 }
 
-/* パソコンでは非表示 */
+
 .menu-toggle {
   display: none;
 }
@@ -270,9 +257,6 @@ nav a {
 }
 
 
-/* ====================================
-   モバイルメニュー
-==================================== */
 
 @media screen and (max-width: 767px) {
 
@@ -403,7 +387,7 @@ nav a {
       #fffdf7;
   }
 
-  /* MENU見出し */
+
   .mobile-menu-heading {
     display: flex;
     justify-content: space-between;
@@ -422,7 +406,6 @@ nav a {
     font-size: 11px;
   }
 
-  /* ナビゲーションリンク */
   .mobile-nav-link,
   .mobile-work-button {
     width: 100%;
@@ -460,7 +443,6 @@ nav a {
     color: #32c5ee;
   }
 
-  /* Work */
   .mobile-work {
     border-bottom: 1px solid #e0e5eb;
   }
@@ -487,7 +469,6 @@ nav a {
   .mobile-work.active .mobile-arrow {
     transform: rotate(225deg);
   }
-
 
   .mobile-work-content {
     display: none;
@@ -546,18 +527,15 @@ nav a {
     color: #8994a5;
   }
 
-  /* スクロール禁止 */
   body.menu-open {
     overflow: hidden;
   }
 
-  /* 固定ヘッダー分の余白 */
   .site-content {
     padding-top: 0;
   }
 }
 
-/* 動きを減らす設定への対応 */
 @media (prefers-reduced-motion: reduce) {
 
   .mobile-menu,
@@ -566,7 +544,7 @@ nav a {
   }
 }
 
-/* フッター全体 */
+
 .footer {
   width: 100%;
   height: 397px;
@@ -576,7 +554,6 @@ nav a {
   padding-top: 60px;
 }
 
-/* 中央のグレー部分 */
 .footer-inner {
   width: 100%;
   height: 250px;
@@ -587,7 +564,6 @@ nav a {
   justify-content: flex-end;
 }
 
-/* キャラクター画像 */
 .footer-character {
   position: absolute;
   left: 20px;
@@ -601,7 +577,6 @@ nav a {
   display: block;
 }
 
-/* 右側のコンテンツ */
 .footer-content {
   width: 55%;
   display: flex;
@@ -612,7 +587,7 @@ nav a {
   z-index: 1;
 }
 
-/* SNSアイコン */
+
 .sns-icons {
   display: flex;
   align-items: center;
@@ -633,7 +608,6 @@ nav a {
   transition: opacity 0.3s;
 }
 
-
 @media screen and (max-width: 767px) {
 
   .sns-icons {
@@ -652,7 +626,6 @@ nav a {
   }
 }
 
-
 .sns-icons img {
   display: block;
   width: 100%;
@@ -667,7 +640,6 @@ nav a {
   opacity: 0.6;
 }
 
-/* ナビゲーション */
 .footer-nav {
   display: flex;
   align-items: center;
@@ -689,7 +661,6 @@ nav a {
   color: #32C5EE;
 }
 
-/* ナビゲーションの縦並び */
 .nav-link {
   display: flex;
   flex-direction: column;
@@ -699,7 +670,6 @@ nav a {
   text-decoration: none;
 }
 
-/* 英語 */
 .nav-en {
   font-size: 32px;
   font-weight: 500;
@@ -707,7 +677,6 @@ nav a {
   color: #fff;
 }
 
-/* カタカナ */
 .nav-ja {
   font-size: 11px;
   font-weight: 400;
@@ -716,14 +685,13 @@ nav a {
   line-height: 1.4;
 }
 
-/* ホバー */
+
 .nav-link:hover .nav-en,
 .nav-link:hover .nav-ja,
 .work-nav:hover .nav-en,
 .work-nav:hover .nav-ja {
   color: #FFF131;
 }
-
 
 @media screen and (max-width: 767px) {
 
@@ -758,7 +726,7 @@ nav a {
   }
 }
 
-/* ページトップボタン */
+
 #page-top {
   position: fixed;
   right: 30px;
@@ -780,7 +748,7 @@ nav a {
   font-weight: 900;
   text-decoration: none;
 
-  /* 最初は非表示 */
+
   opacity: 0;
   visibility: hidden;
   transform: translateY(20px);
@@ -793,7 +761,7 @@ nav a {
     background 0.3s ease;
 }
 
-/* スクロールすると表示 */
+
 #page-top.show {
   opacity: 1;
   visibility: visible;
@@ -801,19 +769,19 @@ nav a {
   pointer-events: auto;
 }
 
-/* マウスを乗せたとき */
+
 #page-top.show:hover {
   background: #c8f4d9;
   transform: translateY(-5px);
 }
 
-/* 上向き矢印 */
+
 #page-top .top-arrow {
   font-size: 30px;
   line-height: 1;
 }
 
-/* スマホ */
+
 @media screen and (max-width: 767px) {
   #page-top {
     right: 15px;
@@ -867,26 +835,25 @@ nav a {
   color: #FFF131;
 }
 
-/* ヘッダーを優先して表示 */
+
 .header {
     z-index: 1000;
 }
 
-/* TOPへ戻るボタン */
+
 #page-top {
     z-index: 100;
 }
 
-/* スマホ用ナビゲーション */
+
 .mobile-menu {
     z-index: 1001;
 }
 
-/* ハンバーガーボタン */
+
 .menu-toggle {
     z-index: 1002;
 }
-
 
 @media screen and (max-width: 767px) {
 
@@ -952,4 +919,49 @@ nav a {
     width: 220px;
     margin: 0;
 }
- 
+ @media screen and (max-width: 767px) {
+
+    .header {
+        pointer-events: none;
+    }
+
+    .menu-toggle,
+    .mobile-menu.show {
+        pointer-events: auto;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .exhibit-reveal { opacity: 0; translate: 0 24px; }
+    .exhibit-reveal.exhibit-shown {
+        animation: exhibitReveal .75s cubic-bezier(.22,1,.36,1) backwards;
+        animation-delay: var(--exhibit-delay, 0ms);
+        opacity: 1; translate: none;
+    }
+    @keyframes exhibitReveal {
+        from { opacity: 0; translate: 0 24px; }
+        to { opacity: 1; translate: 0 0; }
+    }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .pc-nav .nav-en { position: relative; }
+    .pc-nav .nav-en::after {
+        content: ""; position: absolute; left: 0; bottom: -4px;
+        width: 100%; height: 2px; background: currentColor;
+        transform: scaleX(0); transition: transform .3s ease;
+    }
+    .pc-nav a:hover .nav-en::after,
+    .pc-nav a:focus-visible .nav-en::after { transform: scaleX(1); }
+}
+
+.footer-character {
+    width: clamp(100px, 35vw, 480px);
+    left: clamp(3px, 1.5vw, 20px);
+    top: clamp(-140px, -10vw, -30px);
+}
+
+.footer-character img {
+    width: 100%;
+    height: auto;
+    display: block;
+}

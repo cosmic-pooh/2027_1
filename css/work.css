@@ -4,6 +4,10 @@ body {
     text-decoration: none;
 }
 
+body a:hover{
+    color: #FFF131;
+}
+
 a{
     text-decoration: none;
 }
@@ -187,4 +191,24 @@ h6.about-p {
     .about-br{
         display: none;
     }
+}
+
+.list {
+    font-size: clamp(18px, 2.5vw, 32px);
+    width: fit-content;
+    min-width: 220px;
+    max-width: 90%;
+    padding: 15px 30px;
+    margin: 20px auto 0;
+    white-space: nowrap;
+    box-sizing: border-box;
+}
+
+
+.list {
+    transition: color 0.3s ease;
+}
+
+.list:hover {
+    color: #FFF131;
 }
