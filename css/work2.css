@@ -417,3 +417,8 @@ h2 {
 @media (prefers-reduced-motion: reduce) {
     .works-menu-panel, .works-toggle-arrow { transition: none !important; }
 }
+
+ .works-sidebar a:hover{
+    color: #FFF131;
+} 
+ 
