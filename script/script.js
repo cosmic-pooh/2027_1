@@ -474,3 +474,25 @@ document.addEventListener("DOMContentLoaded", () => {
         });
 
 });
+
+// 矢印クリックでメガメニューを開閉
+document.addEventListener("DOMContentLoaded", () => {
+
+    const arrow = document.querySelector(".pc-arrow");
+    const menu = document.getElementById("megaMenu");
+    const workBtn = document.getElementById("csrBtn");
+
+    if (!arrow || !menu || !workBtn) return;
+
+    arrow.addEventListener("click", (e) => {
+
+        e.preventDefault();
+        e.stopPropagation();
+
+        const isOpen = menu.classList.toggle("show");
+
+        workBtn.classList.toggle("active", isOpen);
+
+    });
+
+});
