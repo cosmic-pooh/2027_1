@@ -552,3 +552,14 @@ figure {
         bottom: 75px;
     }
 }
+
+.pc-arrow {
+    position: relative;
+    cursor: pointer;
+}
+
+.pc-arrow::before {
+    content: "";
+    position: absolute;
+    inset: -12px;
+}

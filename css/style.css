@@ -78,8 +78,8 @@ body {
 
 .work-nav .pc-arrow {
   display: inline-block;
-  width: 9px;
-  height: 9px;
+  width: 15px;
+  height: 15px;
   border-right: 2px solid #fff;
   border-bottom: 2px solid #fff;
   transform: rotate(45deg);
@@ -964,4 +964,15 @@ nav a {
     width: 100%;
     height: auto;
     display: block;
+}
+
+.pc-arrow {
+    position: relative;
+    cursor: pointer;
+}
+
+.pc-arrow::before {
+    content: "";
+    position: absolute;
+    inset: -12px;
 }
