@@ -5,6 +5,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>学生作品展サイト2027</title>
+   <link rel="shortcut icon" href="img/favicon.ico">
+   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="css/normalize.css">
   <!-- reset.css ress -->
   <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css" />
@@ -845,8 +847,9 @@
         <div class="menu-inner">
 
           <div class="menu-feature">
-            <a href="#">
+            
               <img src="img/home_poster_gr.png" alt="作品展ポスター">
+          <a href="work.html">
               <h2>作品一覧</h2>
             </a>
           </div>
@@ -1037,8 +1040,14 @@
   <!-- メインサイト終わり -->
   <script src="https://code.jquery.com/jquery-3.4.1.min.js"
     integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+
   <script src="https://cdnjs.cloudflare.com/ajax/libs/vivus/0.4.4/vivus.min.js"></script>
   <script src="script/script.js"></script>
+  <dialog id="image-modal" class="image-modal">
+    <button type="button" class="modal-close"
+        aria-label="閉じる">×</button>
+    <img id="modal-image" alt="">
+</dialog>
 </body>
 
 </html>
