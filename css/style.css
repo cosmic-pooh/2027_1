@@ -14,7 +14,6 @@ body {
 body {
   background-color: #32C5EE;
 }
-
 @media screen and (max-width: 767px) {
   body {
     font-size: clamp(1rem, 0.8rem + 1vw, 1.5rem);
@@ -438,10 +437,8 @@ nav a {
     white-space: nowrap;
   }
 
-  .mobile-nav-link:active,
-  .mobile-work-button:active {
-    color: #32c5ee;
-  }
+ 
+ 
 
   .mobile-work {
     border-bottom: 1px solid #e0e5eb;
@@ -893,7 +890,7 @@ nav a {
     text-align: center;
 }
 
-.mega-menu .menu-feature a {
+.mega-menu .menu-feature  {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -975,4 +972,223 @@ nav a {
     content: "";
     position: absolute;
     inset: -12px;
+}
+
+.mega-menu {
+    transition-duration: 0.4s;
+}
+
+
+.mega-menu.show {
+    transition-duration: 0.4s;
+}
+
+
+.menu-feature img {
+    cursor: zoom-in;
+    transition: opacity 0.3s ease;
+}
+
+.menu-feature img:hover {
+    opacity: 0.7;
+}
+
+.image-modal {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    padding: 0;
+    border: none;
+    background: transparent;
+    max-width: 95vw;
+    max-height: 95vh;
+}
+
+.image-modal::backdrop {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(10px);
+}
+
+#modal-image {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 90vw;
+    max-height: 85vh;
+    object-fit: contain;
+}
+
+.modal-close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: #535F91;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+#megaMenu img {
+    cursor: zoom-in;
+}
+
+/* 作品画像のカーソル */
+.works-grid img {
+    cursor: zoom-in;
+}
+
+/* 拡大表示画面 */
+.image-modal {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background-color: transparent;
+    box-sizing: border-box;
+}
+
+.image-modal[open] {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: modalFade 0.3s ease;
+}
+
+/* 背景を暗くする */
+.image-modal::backdrop {
+    background-color: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+/* 拡大画像 */
+#modal-image {
+    width: auto;
+    height: auto;
+    max-width: 90vw;
+    max-height: 85vh;
+    object-fit: contain;
+}
+
+/* 閉じるボタン */
+.modal-close {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 45px;
+    color: #FFFFFF;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* 拡大時のスクロール禁止 */
+body.modal-open {
+    overflow: hidden;
+}
+
+#modal-image {
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.2);
+}
+
+.modal-close {
+    color: #535F91;
+}
+
+/* フェードアニメーション */
+@keyframes modalFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* スマホ用 */
+@media screen and (max-width: 767px) {
+
+    #modal-image {
+        max-width: 95vw;
+        max-height: 80vh;
+    }
+
+    .modal-close {
+        top: 10px;
+        right: 15px;
+        font-size: 35px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+
+    .works-grid img {
+        cursor: pointer;
+        pointer-events: auto;
+        touch-action: manipulation;
+    }
+
+    .image-modal {
+        position: fixed;
+        inset: 0;
+        width: 100vw;
+        height: 100dvh;
+        max-width: none;
+        max-height: none;
+        padding: 0;
+        margin: 0;
+        z-index: 99999;
+    }
+
+    .image-modal[open] {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #modal-image {
+        width: auto;
+        height: auto;
+        max-width: 95vw;
+        max-height: 85dvh;
+        object-fit: contain;
+    }
+
+    .modal-close {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        font-size: 40px;
+        color: #535F91;
+        z-index: 10;
+    }
+}
+
+.mega-menu .menu-feature h2 {
+    transition: color 0.3s ease;
+}
+
+.mega-menu .menu-feature a:hover h2 {
+    color: #FFF131;
+}
+
+#page-top {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: none;
 }
