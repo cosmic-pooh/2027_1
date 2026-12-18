@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>学生作品展サイト2027</title>
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/interview.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+
+  <!-- メインサイト始まり -->
+  <div class="site-content">
+
+    <header class="header">
+      <div class="nav">
+
+        <!-- PC用ナビゲーション -->
+        <nav class="pc-nav">
+          <a href="index.html" class="nav-link">
+            <span class="nav-en">Home</span>
+            <span class="nav-ja">ホーム</span>
+          </a>
+
+          <a href="course.html" class="nav-link">
+            <span class="nav-en">Course</span>
+            <span class="nav-ja">コース</span>
+          </a>
+
+          <a href="work.html"><button id="csrBtn" class="work-nav" type="button">
+              <span class="nav-top">
+                <span class="nav-en">Work</span>
+                <span class="pc-arrow"></span>
+              </span>
+              <span class="nav-ja">ワーク</span>
+            </button></a>
+
+          <a href="interview.html" class="nav-link" id="int">
+            <span class="nav-en">Interview</span>
+            <span class="nav-ja">インタビュー</span>
+          </a>
+        </nav>
+
+        <!-- スマホ用ボタン -->
+        <div class="mobile-buttons">
+          <button class="menu-toggle" id="menuToggle" type="button" aria-label="メニューを開く" aria-controls="mobileMenu"
+            aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- PC用メガメニュー -->
+      <div class="mega-menu" id="megaMenu">
+        <div class="menu-inner">
+
+          <div class="menu-feature">
+   
+              <img src="img/home_poster_gr.png" alt="作品展ポスター">
+          <a href="work.html">
+              <h2>作品一覧</h2>
+            </a>
+          </div>
+
+          <div class="menu-column">
+            <h3>一年生</h3>
+            <div class="menu-links">
+              <a href="poster1.html">作品展ポスター1年</a>
+              <a href="stippling.html">点描</a>
+              <a href="car.html">車広告</a>
+              <a href="calendar.html">カレンダー</a>
+              <a href="3d.html">3Dモデリング1年</a>
+
+            </div>
+          </div>
+
+          <div class="menu-column">
+            <h3>二年生</h3>
+            <div class="menu-links">
+              <a href="poster2.html">作品展ポスター2年</a>
+              <a href="icon.html">Icon' 50</a>
+              <a href="camp.html">会員証カードデザイン</a>
+              <a href="newyear.html">年賀状</a>
+              <a href="3d2.html">3Dモデリング2年</a></li>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- 新しいスマホ用ナビゲーション -->
+      <nav class="mobile-menu" id="mobileMenu" aria-label="スマホ用メニュー" inert>
+        <div class="mobile-menu-inner">
+
+          <div class="mobile-menu-heading">
+            <span>MENU</span>
+            <small>学生作品展 2027</small>
+          </div>
+
+          <a href="index.html" class="mobile-nav-link">
+            <span>Home</span>
+            <small>ホーム</small>
+          </a>
+
+          <!-- Work アコーディオン -->
+          <div class="mobile-work" data-menu="work">
+            <button class="mobile-work-button" type="button" aria-expanded="false">
+              <span>Work</span>
+              <span class="mobile-work-right">
+                <small>作品</small>
+                <span class="mobile-arrow"></span>
+              </span>
+            </button>
+
+            <div class="mobile-work-content">
+              <a href="work.html">作品について<span>↗</span></a>
+
+              <div class="mobile-year">01 / 一年生</div>
+              <a href="poster1.html">作品展ポスター1年</a>
+              <a href="stippling.html">点描</a>
+              <a href="car.html">車広告</a>
+              <a href="calendar.html">カレンダー</a>
+              <a href="3d.html">3Dモデリング1年</a>
+
+              <div class="mobile-year">02 / 二年生</div>
+              <a href="poster2.html">作品展ポスター2年</a>
+              <a href="icon.html">Icon' 50</a>
+              <a href="camp.html">会員証デザイン</a>
+              <a href="newyear.html">年賀状</a>
+              <a href="3d2.html">3Dモデリング2年</a>
+            </div>
+          </div>
+
+          <a href="course.html" class="mobile-nav-link">
+            <span>Course</span>
+            <small>コース</small>
+          </a>
+
+          <a href="interview.html" class="mobile-nav-link">
+            <span>Interview</span>
+            <small>インタビュー</small>
+          </a>
+
+          <div class="mobile-menu-footer">
+          </div>
+
+        </div>
+      </nav>
+
+    </header>
+    <!-- メイン始まり -->
+<main>
+   <h1 class="top-midashi dela-gothic-one-regular">インタビュー</h1>
+      <details class="accordion-1">
+        <summary class="dela-gothic-one-regular">COMPUTER</summary>
+        <div class="accordion-2">
+              <details>
+                        <summary class="dela-gothic-one-regular">システムエンジニアコース H.Tさん</summary>
+                        <div class="questionanswer1">
+                          <p class="question1">普段の授業内容</p>
+                          <p class="answer1">先生からの課題で1人での制作、チームでのシステム開発の二つが主な授業</p>
+                          <p class="question1">そのコースに入ろうと思った理由</p>
+                          <p class="answer1">IT化が進んでいるのでそういった仕事を将来選べるようにするため</p>
+                          <p class="question1">展示作品について</p>
+                          <p class="answer1">会議などの予約のシステムの制作をしている。10数名のチームで制作しており利便性を意識して制作している。</p>
+                          <p class="question1">普段の制作で意識していること</p>
+                          <p class="answer1">個人製作では自分が理解していない技術は使用しないようにしている。<br>
+                                                チームで制作する場合はみんながわかりやすいようにデータを作ったり説明するようにする。</p>
+                          <p class="question1">授業の中で楽しいときうれしいとき</p>
+                          <p class="answer1">チームで制作するときに自分だけじゃできなかったことが出来るようになる。<br>
+                                                連携やチームワークを感じる瞬間が特に楽しい。</p>
+                          <p class="question1">入学を考えている学生に一言あれば</p>
+                          <p class="answer1">チームでの制作があるので技術を磨く以外にも、できるだけ同じコースの人と仲良くしたりチームで制作しやすい雰囲気作りもできるといい。</p>
+                        </div>
+              </details>
+              <details>
+                        <summary class="dela-gothic-one-regular">システムエンジニアコース</summary>
+                        <div class="questionanswer1">
+                          <p class="question1">普段の授業内容</p>
+                          <p class="answer1">回答</p>
+                          <p class="question1">そのコースに入ろうと思った理由</p>
+                          <p class="answer1">回答</p>
+                          <p class="question1">展示作品について</p>
+                          <p class="answer1">回答</p>
+                          <p class="question1">普段の制作で意識していること</p>
+                          <p class="answer1">回答</p>
+                          <p class="question1">授業の中で楽しいときうれしいとき</p>
+                          <p class="answer1">回答</p>
+                          <p class="question1">入学を考えている学生に一言あれば</p>
+                          <p class="answer1">回答</p>
+                        </div>
+              </details>
+        </div>
+      </details>
+      <!-- ゲームコース -->
+      <details class="accordion-3">
+        <summary class="dela-gothic-one-regular">GAME</summary>
+        <div class="accordion-4">
+              <details>
+                        <summary class="dela-gothic-one-regular">CGクリエイターコース A.Kさん</summary>
+                        <div class="questionanswer2">
+                          <p class="question2">普段の授業内容</p>
+                          <p class="answer2">基本はCGのmayaというツールを使ったCGの制作やデザインを教えてもらっている。</p>
+                          <p class="question2">そのコースに入ろうと思った理由</p>
+                          <p class="answer2">もともとゲーム業界に興味があり、ゲーム業界について学びつつCGについてもしっかり学べるCGクリエイターコースを選んだ。</p>
+                          <p class="question2">展示作品について</p>
+                          <p class="answer2">メカ昆虫がテーマということでメカの蜂を制作した。<br>
+                                                メカらしさを残しつつ蜂のリアルな要素も入れる作品になるように頑張った。<br>
+                                                制作期間は2~3週間。</p>
+                          <p class="question2">普段の制作で意識していること</p>
+                          <p class="answer2">作品を制作する際に説得力を持たせるために、リアリティを意識して制作するようにしている。</p>
+                          <p class="question2">授業の中で楽しいときうれしいとき</p>
+                          <p class="answer2">クオリティの高いCGができてゲーム制作に取り入れたり、いい写真を撮れたりした時が成長を感じられてうれしい。</p>
+                          <p class="question2">入学を考えている学生に一言あれば</p>
+                          <p class="answer2">ひたすらCGの作品を制作するので制作を苦に思わない、楽しいと思えるような人におすすめ。</p>
+                        </div>
+              </details>
+              <details>
+                        <summary class="dela-gothic-one-regular">CGクリエイターコース</summary>
+                        <div class="questionanswer2">
+                          <p class="question2">普段の授業内容</p>
+                          <p class="answer2">回答</p>
+                          <p class="question2">そのコースに入ろうと思った理由</p>
+                          <p class="answer2">回答</p>
+                          <p class="question2">展示作品について</p>
+                          <p class="answer2">回答</p>
+                          <p class="question2">普段の制作で意識していること</p>
+                          <p class="answer2">回答</p>
+                          <p class="question2">授業の中で楽しいときうれしいとき</p>
+                          <p class="answer2">回答</p>
+                          <p class="question2">入学を考えている学生に一言あれば</p>
+                          <p class="answer2">回答</p>
+                        </div>
+              </details>
+        </div>
+      </details>
+      <!-- デザインコース -->
+      <details class="accordion-5">
+        <summary class="dela-gothic-one-regular">DESIGN</summary>
+        <div class="accordion-6">
+              <details>
+                        <summary class="dela-gothic-one-regular">コース</summary>
+                        <div class="questionanswer3">
+                          <p class="question3">普段の授業内容</p>
+                          <p class="answer3">回答</p>
+                          <p class="question3">そのコースに入ろうと思った理由</p>
+                          <p class="answer3">回答</p>
+                          <p class="question3">展示作品について</p>
+                          <p class="answer3">回答</p>
+                          <p class="question3">普段の制作で意識していること</p>
+                          <p class="answer3">回答</p>
+                          <p class="question3">授業の中で楽しいときうれしいとき</p>
+                          <p class="answer3">回答</p>
+                          <p class="question3">入学を考えている学生に一言あれば</p>
+                          <p class="answer3">回答</p>
+                        </div>
+              </details>
+              <details>
+                        <summary class="dela-gothic-one-regular">コース</summary>
+                        <div class="questionanswer3">
+                          <p class="question3">普段の授業内容</p>
+                          <p class="answer3">回答</p>
+                          <p class="question3">そのコースに入ろうと思った理由</p>
+                          <p class="answer3">回答</p>
+                          <p class="question3">展示作品について</p>
+                          <p class="answer3">回答</p>
+                          <p class="question3">普段の制作で意識していること</p>
+                          <p class="answer3">回答</p>
+                          <p class="question3">授業の中で楽しいときうれしいとき</p>
+                          <p class="answer3">回答</p>
+                          <p class="question3">入学を考えている学生に一言あれば</p>
+                          <p class="answer3">回答</p>
+                        </div>
+              </details>
+        </div>
+      </details>
+      <!-- サウンドコース -->
+      <details class="accordion-7">
+        <summary class="dela-gothic-one-regular">SOUND</summary>
+        <div class="accordion-8">
+              <details>
+                        <summary class="dela-gothic-one-regular">音響コース M.Yさん</summary>
+                        <div class="questionanswer4">
+                          <p class="question4">普段の授業内容</p>
+                          <p class="answer4">音響の基礎を身に付ける授業をしています。<br>
+                                                また、国家試験に向けての勉強を行っています。</p>
+                          <p class="question4">そのコースに入ろうと思った理由</p>
+                          <p class="answer4">もともと音楽が好きで、ライブを見に行った時に、ライブは裏方があってこそ成り立つものだと気づきました。<br>
+                                                そこから、自分も学んでみたいと思いました。</p>
+                          <p class="question4">学生ライブについて</p>
+                          <p class="answer4">1年生と2年生をリーダーとしてまとめていくことに苦労しました。<br>
+                                                また、ライブが成功するか不安に感じる時もありました。</p>
+                          <p class="question4">普段の制作で意識していること</p>
+                          <p class="answer4">どんな演出をしたらお客さんを楽しませることが出来るかを意識して制作しています。</p>
+                          <p class="question4">授業の中で楽しいときうれしいとき</p>
+                          <p class="answer4">入学当初は準備などやることが多くわからないことがたくさんありましたが、今では率先して動けるようになり、1年生にも教えられるようになりました。</p>
+                          <p class="question4">入学を考えている学生に一言あれば</p>
+                          <p class="answer4">音響コースは楽しいのが一番です。<br>
+                                                広コンは先生と生徒の距離が近く、国家試験への対策が手厚かったり、外部の方や他コースの方と関わることも多く、楽しいのでぜひ来てください。</p>
+                        </div>
+              </details>
+              <details>
+                        <summary class="dela-gothic-one-regular">音響コース M.Aさん</summary>
+                        <div class="questionanswer4">
+                          <p class="question4">普段の授業内容</p>
+                          <p class="answer4">機材を使って操作の仕方を学んだり、現在は国家試験に向けての勉強を行っています。</p>
+                          <p class="question4">そのコースに入ろうと思った理由</p>
+                          <p class="answer4">ライブ映像を見たとき音響に興味を持ち、広コンのオープンキャンパスに行ってみて、本格的に音響について学んでみたいと思いました。</p>
+                          <p class="question4">学生ライブについて</p>
+                          <p class="answer4">みんなをまとめることや、アーティストさんなどの外部交渉にてこずりました。<br>
+                                                また、制作をする中でどういうライブを作っていくか試行錯誤しました。</p>
+                          <p class="question4">普段の制作で意識していること</p>
+                          <p class="answer4">自分たちだけでなく演者の方たちも楽しめるようなライブを作れるように意識しています。</p>
+                          <p class="question4">授業の中で楽しいときうれしいとき</p>
+                          <p class="answer4">入学当初はできないことが多かったですが、練習を続けていくうちに楽しくなりました。<br>
+                                                また、自分の新たな一面を見つけられました。</p>
+                          <p class="question4">入学を考えている学生に一言あれば</p>
+                          <p class="answer4">イベント運営側も観客側も体験できて楽しいコースだと思います。<br>
+                                                また、わからないことも先生に聞きやすいし、ここでしか体験できないようなこともたくさんあるのでぜひ来てもらえたらうれしいです。</p>
+                        </div>
+              </details>
+        </div>
+      </details>
+    </main>
+    <!-- メイン終わり -->
+    <footer class="footer">
+
+      <div class="footer-inner">
+
+        <!-- キャラクター画像 -->
+        <div class="footer-character">
+          <img src="img/キャラクターイラスト.png" alt="キャラクター">
+        </div>
+
+        <!-- 右側のコンテンツ -->
+        <div class="footer-content">
+
+          <!-- SNSアイコン -->
+          <div class="sns-icons">
+
+            <a href="https://x.com/koshiki_hirocom" target="_blank"><img src="img/エックス.png" alt=""></a>
+
+            <a href="https://www.instagram.com/hirocomstagram/?utm_source=ig_web_button_share_sheet"
+              target="_blank"><img src="img/インスタグラム.png" alt=""></a>
+
+            <a href="https://www.youtube.com/@HirocomRobo" target="_blank" class="youtube"><img src="img/ユーチューブ.png"
+                alt=""></a>
+          </div>
+
+          <div class="hirocom">広島コンピュータ専門学校公式SNS</div>
+
+          <!-- ナビゲーション -->
+          <nav class="footer-nav">
+            <a href="index.html">Home</a>
+            <span>|</span>
+            <a href="course.html">Course</a>
+            <span>|</span>
+            <a href="work.html">Work</a>
+            <span>|</span>
+            <a href="interview.html">Interview</a>
+          </nav>
+
+        </div>
+
+      </div>
+
+    </footer>
+
+    <!-- ページトップへ戻るボタン -->
+    <a href="#" id="page-top" aria-label="ページの先頭へ戻る">
+      TOPへ
+    </a>
+</div>
+    <!-- メインサイト終わり -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"
+      integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vivus/0.4.4/vivus.min.js"></script>
+    <script src="script/script.js"></script>
+    <dialog id="image-modal" class="image-modal">
+      <button type="button" class="modal-close" aria-label="閉じる">×</button>
+      <img id="modal-image" alt="">
+    </dialog>
+</body>
+
+</html>
