@@ -1,46 +1,78 @@
-main{
+main {
   padding: 10em;
+  flex: 1;
 }
 
+.top-midashi {
+  text-align: center;
+  font-size: 100px;
+  padding-top: 0;
+  color: #535F91;
+}
+
+.dela-gothic-one-regular {
+  font-family: "Dela Gothic One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* 緑色の縁取り用クラス */
+summary.dela-gothic-one-regular-in,
 .dela-gothic-one-regular-in {
   font-family: "Dela Gothic One", sans-serif;
-  font-weight: 200;
+  font-weight: 400;
   font-style: normal;
-  font-size: 50px;
-  -webkit-text-stroke-width: 0.5px;
-  -webkit-text-stroke-color: #2ea82a;
+  -webkit-text-stroke: 1.5px #2ea82a;
+  paint-order: stroke fill;
 }
 
 /* --- 共通設定（4色すべてに適用） --- */
-.accordion-1, .accordion-3, .accordion-5, .accordion-7 {
+.accordion-1,
+.accordion-3,
+.accordion-5,
+.accordion-7 {
   max-width: 1100px;
   margin: 0 auto 1em;
 }
 
 /* 親・子すべてのsummaryの共通見た目 */
-details > summary {
+details>summary {
   display: block;
   position: relative;
-  padding: 0 0 10px;
+  padding: 0 75px 10px 0;
+  /* 右側の丸ボタンと文字が重ならないように余白を確保 */
   font-weight: 600;
   cursor: pointer;
   list-style: none;
   font-size: 70px;
 }
 
-details > summary::-webkit-details-marker {
+details>summary::-webkit-details-marker {
   display: none;
 }
 
-/* 子アコーディオン（コース名）の左余白 */
-.accordion-2, .accordion-4, .accordion-6, .accordion-8 {
-  padding: 0 5em 0;
+/* 子アコーディオン（コース名）の余白 */
+.accordion-2,
+.accordion-4,
+.accordion-6,
+.accordion-8 {
+  padding: 0 0 0 3em;
+  /* 右端を親と揃えるため、右パディングは0にする */
 }
 
-/* --- 丸い↓ボタンの共通設定 --- */
-details > summary::before {
+.accordion-2 details>summary,
+.accordion-4 details>summary,
+.accordion-6 details>summary,
+.accordion-8 details>summary {
+  font-size: 45px;
+  /* 親（70px）より少し小さくして階層を分かりやすくする */
+}
+
+/* --- ★変更！！丸い↓ボタンの共通設定（すべて右端に統一） --- */
+details>summary::before {
   position: absolute;
   top: 50%;
+  right: 0;
   transform: translateY(-50%);
   width: 55px;
   height: 55px;
@@ -49,41 +81,52 @@ details > summary::before {
   content: '';
   border-width: 5px;
   border-style: solid;
+  box-sizing: border-box;
 }
 
-details > summary::after {
+details>summary::after {
   position: absolute;
   top: 50%;
+  right: 17.5px;
+  /* 55pxの丸枠の真ん中に20pxの矢印を配置 */
   transform: translateY(-65%) rotate(45deg);
-  width: 25px;
-  height: 25px;
-  border-bottom-width: 8px;
+  width: 20px;
+  height: 20px;
+  border-bottom-width: 7px;
   border-bottom-style: solid;
-  border-right-width: 8px;
+  border-right-width: 7px;
   border-right-style: solid;
   content: '';
   transition: transform 0.3s;
+  box-sizing: border-box;
 }
 
 /* ★ここが重要：直下のdetailsが開いた時だけ矢印を回転させる */
-details[open] > summary::after {
-  transform: translateY(-25%) rotate(225deg);
+details[open]>summary::after {
+  transform: translateY(-30%) rotate(225deg);
 }
 
 /* --- 回答エリアの共通設定 --- */
-.questionanswer1, .questionanswer2, .questionanswer3, .questionanswer4 {
+.questionanswer1,
+.questionanswer2,
+.questionanswer3,
+.questionanswer4 {
   border-width: 5px;
   border-style: solid;
   padding: 1.5em;
   background-color: #ffffff;
 }
 
-.question1, .question2, .question3, .question4 {
+.question1,
+.question2,
+.question3,
+.question4 {
   color: #535F91;
+  font-weight: bold;
 }
 
 details p {
-  font-size: 30px;
+  font-size: 24px;
   transform: translateY(-10px);
   opacity: 0;
   margin: 0;
@@ -96,247 +139,188 @@ details[open] p {
   opacity: 1;
 }
 
-/*コンピュータコース*/
-.accordion-1 > summary { color: #14B3DA; }
-.accordion-1 > summary::before { right: 7.3em; border-color: #14B3DA; }
-.accordion-1 > summary::after { right: calc(7.5em + 2px); border-color: #14B3DA; }
-
-.accordion-2 details > summary { color: #14B3DA; }
-.accordion-2 details > summary::before { right: 1.1em; border-color: #14B3DA; }
-.accordion-2 details > summary::after { right: calc(1.4em + 0.1px); border-color: #14B3DA; }
-
-.questionanswer1 { border-color: #14B3DA; }
-.answer1 { color: #14B3DA; }
-
-
-.accordion-2[open] summary::after {
-  transform: translateY(-25%) rotate(225deg);
+/* --- 各コースのカラー設定 --- */
+/* コンピュータコース */
+.accordion-1>summary,
+.accordion-2 details>summary,
+.answer1 {
+  color: #14B3DA;
 }
 
-/*ゲームコース*/
-
-.accordion-3 > summary { color: #8DDB3F; }
-.accordion-3 > summary::before { right: calc(10.8em + 6px); border-color: #8DDB3F; }
-.accordion-3 > summary::after { right: calc(11.1em + 1px); border-color: #8DDB3F; }
-
-.accordion-4 details > summary { color: #8DDB3F; }
-.accordion-4 details > summary::before { right: 2.2em; border-color: #8DDB3F; }
-.accordion-4 details > summary::after { right: calc(2.3em + 11px); border-color: #8DDB3F; }
-
-.questionanswer2 { border-color: #8DDB3F; }
-.answer2 { color: #8DDB3F; }
-
-/*デザインコース*/
-
-.accordion-5 > summary { color: #F5CD3B; }
-.accordion-5 > summary::before { right: 9.5em; border-color: #F5CD3B; }
-.accordion-5 > summary::after { right: calc(9.7em + 2px); border-color: #F5CD3B; }
-
-.accordion-6 details > summary { color: #F5CD3B; }
-.accordion-6 details > summary::before { right: 1.6em; border-color: #F5CD3B; }
-.accordion-6 details > summary::after { right: calc(1.7em + 8.6px); border-color: #F5CD3B; }
-
-.questionanswer3 { border-color: #F5CD3B; }
-.answer3 { color: #F5CD3B; }
-
-/*サウンドコース*/
-
-.accordion-7 > summary { color: #F591A4; }
-.accordion-7 > summary::before { right: 10.1em; border-color: #F591A4; }
-.accordion-7 > summary::after { right: calc(10.3em + 2px); border-color: #F591A4; }
-
-.accordion-8 details > summary { color: #F591A4; }
-.accordion-8 details > summary::before { right: 7.9em; border-color: #F591A4; }
-.accordion-8 details > summary::after { right: calc(8.2em + 1px); border-color: #F591A4; }
-
-.questionanswer4 { border-color: #F591A4; }
-.answer4 { color: #F591A4; }
-
-
-
-/* 共通 */
-.top-midashi {
-    text-align: center;
-    font-size: 100px;
-    padding-top: 170px;
-    color: #535F91;
+.accordion-1>summary::before,
+.accordion-1>summary::after,
+.accordion-2 details>summary::before,
+.accordion-2 details>summary::after,
+.questionanswer1 {
+  border-color: #14B3DA;
 }
 
-.dela-gothic-one-regular {
-  font-family: "Dela Gothic One", sans-serif;
-  font-weight: 400;
-  font-style: normal;
+/* ゲームコース */
+.accordion-3>summary,
+.accordion-4 details>summary,
+.answer2 {
+  color: #8DDB3F;
 }
 
-/* ｐｃ中間 */
+.accordion-3>summary::before,
+.accordion-3>summary::after,
+.accordion-4 details>summary::before,
+.accordion-4 details>summary::after,
+.questionanswer2 {
+  border-color: #8DDB3F;
+}
+
+/* デザインコース */
+.accordion-5>summary,
+.accordion-6 details>summary,
+.answer3 {
+  color: #F5CD3B;
+}
+
+.accordion-5>summary::before,
+.accordion-5>summary::after,
+.accordion-6 details>summary::before,
+.accordion-6 details>summary::after,
+.questionanswer3 {
+  border-color: #F5CD3B;
+}
+
+/* サウンドコース */
+.accordion-7>summary,
+.accordion-8 details>summary,
+.answer4 {
+  color: #F591A4;
+}
+
+.accordion-7>summary::before,
+.accordion-7>summary::after,
+.accordion-8 details>summary::before,
+.accordion-8 details>summary::after,
+.questionanswer4 {
+  border-color: #F591A4;
+}
+
+
+/* ｐｃ中間 （1500px以下）*/
 @media screen and (max-width: 1500px) {
   .top-midashi {
-    font-size: 50px; /* 60pxだと「COMPUTER」などがはみ出る場合があるため少し調整 */
-    padding-top: 50px;
+    font-size: 55px;
   }
 
-  /* 1. 外側の余白をスマホ向けに狭くする */
+  /* 外側の余白をスマホ向けに狭くする */
   main {
-    padding: 5em 1em;
+    padding: 5em 2em;
   }
 
-  /* 2. 親・子の見出し文字サイズを小さくし、右側にボタン分の余白を確保 */
-  details > summary {
+  /* 親・子の見出し文字サイズを小さくし、右側にボタン分の余白を確保 */
+  details>summary {
     font-size: 50px;
-    padding-right: 45px; /* 文字が丸ボタンに重ならないようにする */
+    padding-right: 50px;
     line-height: 1.4;
   }
 
   /* 子アコーディオン（コース名）の文字サイズと左余白 */
-  .accordion-2, .accordion-4, .accordion-6, .accordion-8 {
-    padding: 0 0 0 1em; /* 5emから1emへ縮小 */
+  .accordion-2,
+  .accordion-4,
+  .accordion-6,
+  .accordion-8 {
+    padding: 0 0 0 1.5em; /* 1emから1.5emへ */
   }
 
-  .accordion-2 details > summary,
-  .accordion-4 details > summary,
-  .accordion-6 details > summary,
-  .accordion-8 details > summary {
+  .accordion-2 details>summary,
+  .accordion-4 details>summary,
+  .accordion-6 details>summary,
+  .accordion-8 details>summary {
     font-size: 30px;
   }
 
-  /* 3. 丸い↓ボタンのサイズをスマホ向けに縮小 */
-  details > summary::before {
+  /* 丸い↓ボタン（35px）と矢印（14px）の真ん中合わせ */
+  details>summary::before {
     width: 35px;
     height: 35px;
     border-width: 3px;
   }
 
-  details > summary::after {
-    width: 15px;
-    height: 15px;
+  details>summary::after {
+    right: 10.5px;
+    width: 14px;
+    height: 14px;
     border-bottom-width: 5px;
     border-right-width: 5px;
   }
 
-  /* 4. バラバラだった丸ボタンの位置を「右端」に統一して揃える */
-  .accordion-1 > summary::before,
-  .accordion-3 > summary::before,
-  .accordion-5 > summary::before,
-  .accordion-7 > summary::before,
-  .accordion-2 details > summary::before,
-  .accordion-4 details > summary::before,
-  .accordion-6 details > summary::before,
-  .accordion-8 details > summary::before {
-    right: 0;
-  }
-
-  /* 丸枠（30px）のちょうど真ん中に矢印（12px）を配置する計算 */
-  .accordion-1 > summary::after,
-  .accordion-3 > summary::after,
-  .accordion-5 > summary::after,
-  .accordion-7 > summary::after,
-  .accordion-2 details > summary::after,
-  .accordion-4 details > summary::after,
-  .accordion-6 details > summary::after,
-  .accordion-8 details > summary::after {
-    right: 9.7px;
-  }
-
   /* 5. 質問・回答の枠と文字サイズをスマホ向けに調整 */
-  .questionanswer1, .questionanswer2, .questionanswer3, .questionanswer4 {
+  .questionanswer1,
+  .questionanswer2,
+  .questionanswer3,
+  .questionanswer4 {
     border-width: 3px;
-    padding: 1em;
+    padding: 1.2em;
   }
 
   details p {
-    font-size: 15px;
+    font-size: 18px;
     line-height: 1.6;
   }
-
-  .question1, .question2, .question3, .question4 {
-    font-weight: bold;
-    margin-top: 0.8em;
-  }
-  .top-midashi {
-    text-align: center;
-    font-size: 55px;
-    padding-top: 170px;
-    color: #535F91;
-}
-.dela-gothic-one-regular {
-  font-family: "Dela Gothic One", sans-serif;
-  font-weight: 200;
-  font-style: normal;
-}
 }
 
-
-/* スマホ */
+/* スマホ（767px以下） */
 @media screen and (max-width: 767px) {
-  .top-midashi {
-    font-size: 50px; /* 60pxだと「COMPUTER」などがはみ出る場合があるため少し調整 */
-    padding-top: 50px;
+  .site-content {
+    min-height: 100dvh;
   }
 
-  /* 1. 外側の余白をスマホ向けに狭くする */
+  /* 外側の余白をスマホ向けに狭くする */
   main {
-    padding: 2em 1em;
+    flex: none;
+    padding: 2em 1em 80px;
   }
 
-  /* 2. 親・子の見出し文字サイズを小さくし、右側にボタン分の余白を確保 */
-  details > summary {
+  .top-midashi {
+    font-size: 40px;
+  }
+
+  /* 親・子の見出し文字サイズを小さくし、右側にボタン分の余白を確保 */
+  details>summary {
     font-size: 24px;
-    padding-right: 45px; /* 文字が丸ボタンに重ならないようにする */
+    padding-right: 40px; /* 文字が丸ボタンに重ならないようにする */
     line-height: 1.4;
   }
 
   /* 子アコーディオン（コース名）の文字サイズと左余白 */
-  .accordion-2, .accordion-4, .accordion-6, .accordion-8 {
-    padding: 0 0 0 1em; /* 5emから1emへ縮小 */
+  .accordion-2,
+  .accordion-4,
+  .accordion-6,
+  .accordion-8 {
+    padding: 0 0 0 1em;
   }
 
-  .accordion-2 details > summary,
-  .accordion-4 details > summary,
-  .accordion-6 details > summary,
-  .accordion-8 details > summary {
+  .accordion-2 details>summary,
+  .accordion-4 details>summary,
+  .accordion-6 details>summary,
+  .accordion-8 details>summary {
     font-size: 18px;
   }
 
-  /* 3. 丸い↓ボタンのサイズをスマホ向けに縮小 */
-  details > summary::before {
+  /* 丸い↓ボタンのサイズをスマホ向けに縮小 */
+  details>summary::before {
     width: 30px;
     height: 30px;
     border-width: 3px;
   }
 
-  details > summary::after {
+  details>summary::after {
+    right: 9px;
     width: 12px;
     height: 12px;
     border-bottom-width: 4px;
     border-right-width: 4px;
   }
 
-  /* 4. バラバラだった丸ボタンの位置を「右端」に統一して揃える */
-  .accordion-1 > summary::before,
-  .accordion-3 > summary::before,
-  .accordion-5 > summary::before,
-  .accordion-7 > summary::before,
-  .accordion-2 details > summary::before,
-  .accordion-4 details > summary::before,
-  .accordion-6 details > summary::before,
-  .accordion-8 details > summary::before {
-    right: 0;
-  }
-
-  /* 丸枠（30px）のちょうど真ん中に矢印（12px）を配置する計算 */
-  .accordion-1 > summary::after,
-  .accordion-3 > summary::after,
-  .accordion-5 > summary::after,
-  .accordion-7 > summary::after,
-  .accordion-2 details > summary::after,
-  .accordion-4 details > summary::after,
-  .accordion-6 details > summary::after,
-  .accordion-8 details > summary::after {
-    right: 9.7px;
-  }
-
-  /* 5. 質問・回答の枠と文字サイズをスマホ向けに調整 */
-  .questionanswer1, .questionanswer2, .questionanswer3, .questionanswer4 {
+  .questionanswer1,
+  .questionanswer2,
+  .questionanswer3,
+  .questionanswer4 {
     border-width: 3px;
     padding: 1em;
   }
@@ -346,65 +330,35 @@ details[open] p {
     line-height: 1.6;
   }
 
-  .question1, .question2, .question3, .question4 {
-    font-weight: bold;
+  .question1,
+  .question2,
+  .question3,
+  .question4 {
     margin-top: 0.8em;
   }
-  .top-midashi {
-    text-align: center;
-    font-size: 55px;
-    padding-top: 170px;
-    color: #535F91;
-}
-.dela-gothic-one-regular {
-  font-family: "Dela Gothic One", sans-serif;
-  font-weight: 200;
-  font-style: normal;
-}
+
+  .footer {
+    margin-top: auto;
+  }
+
+  body {
+    background-repeat: no-repeat;
+    background-color: #32C5EE;
+  }
 }
 
+/* ページ全体の背景・レイアウト */
 
-/* ページ全体 */
 body {
-    background-image: linear-gradient(rgb(255, 255, 255), rgb(153, 226, 247) 61%, rgb(50, 197, 238));
+  background-image: linear-gradient(rgb(255, 255, 255), rgb(153, 226, 247) 61%, rgb(50, 197, 238));
 }
 
 .site-content {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
-/* メインコンテンツ */
-main {
-    flex: 1;
-}
-
-/* フッター */
 .footer {
-    flex-shrink: 0;
-}
-
-.top-midashi{
-  padding-top: 0;
-}
-
-@media screen and (max-width: 767px) {
-    .site-content {
-        min-height: 100dvh;
-    }
-
-    main {
-        flex: none;
-        padding-bottom: 80px;
-    }
-
-    .footer {
-        margin-top: auto;
-    }
-
-    body {
-        background-repeat: no-repeat;
-        background-color: #32C5EE;
-    }
+  flex-shrink: 0;
 }
